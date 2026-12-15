@@ -1,0 +1,152 @@
+[savagewind] Savage Wind 0.7.1-beta.1 (commit b8b8621, tree 68bfbba, modified)
+[paths] data: D:\Zelda-BotW\Savage Wind\Co-op\play
+[settings] loaded D:\Zelda-BotW\Savage Wind\Co-op\play\savagewind.ini
+[settings] sparse_heap=off
+[start] achievements
+[start] checking the game files (the step before: 2 ms)
+[window] display 1: 24MB56 1920x1080 (primary)
+[window] display 2: Wide viewing angle & High density FlexView Display 1920x1080 1920x1080
+[window] display 1: desktop 1920x1080 (density 1.00, 60.00 Hz), 24 fullscreen sizes; offered: 1920x1080 640x360 960x540 1280x720 1600x900 1280x540 1708x720 1920x810 1280x800 1680x1050 640x480 800x600 1024x768 1280x1024
+[window] video driver windows
+[window] window 1280x720
+[dlss] NVIDIA's DLSS libraries are not next to savagewind.exe (the setup downloads them): DLSS off
+[vk] application version 0.7.101 (Savage Wind 0.7.1-beta.1)
+[vk] gpu 0: Intel(R) UHD Graphics 620 (api 1.3.215)
+[vk] selected GPU 0 (automatic)
+[vk] sparse heap auto: shared memory 4043 MB, under 6144 MB: the sparse heap
+[vk] GPU overlap on (the game's frame fence waited one frame late; SAVAGEWIND_GPU_OVERLAP=0: off)
+[vk] global memory the HUD reads: copied at translation (every pass, vertex data the HUD's)
+[vk] stars: 8x brightness, 3x size
+[vk] shader global memory: by address (storage buffer limit 1023 MB), the HUD's reads through copies
+[vk] queue family 0: flags 0xf, queues 1, present yes, sparse binding yes
+[vk] using Intel(R) UHD Graphics 620
+[vk] view format lists off
+[vk] sparse buffer capability: sparseBinding yes, sparseResidencyBuffer yes, address space 16711680 MB
+[vk] external host memory import: supported, minimum pointer alignment 4096 bytes
+[vk] memory heap 0: 4043 MB, flags 0x1
+[vk] memory type 0: heap 0, flags 0x1
+[vk] memory type 1: heap 0, flags 0x7
+[vk] memory type 2: heap 0, flags 0xf
+[vk] memory budget extension off
+[vk] memory priority off (set SAVAGEWIND_VK_MEMORY_PRIORITY=1 to enable)
+[vk] pageable device-local memory off
+[vk] GPU checkpoints on (a device loss logs the pass the GPU was in; SAVAGEWIND_VK_CHECKPOINTS=0: off)
+[vk] provoking vertex: last (as NVN)
+[vk] pipelines made one at a time (#1502)
+[vk] driver: Intel Corporation Intel driver (id 5), ASTC sampled by the GPU
+[vk] maintenance5 not supported
+[vk] sparse buffer feature enablement unavailable on selected queue/device; nonresident strict no
+[vk] graphics pipeline libraries off
+[vk] attachment feedback loops off on Intel GPUs (target copies)
+[fsr] AMD FSR API: upscaler versions 3.1.6, 2.3.4 (FSR 4: AMD Radeon only)
+[vk] sparse heap path: disabled, adapter "Intel(R) UHD Graphics 620", vendor 0x8086, type integrated, setting off, override unset, host-import probe not run
+[vram] blocks ahead of need: automatic (from the first block over 2 ms); video memory 4043 MB, budget 3639 MB (VK_EXT_memory_budget), in use 8 MB, blocks of 64 MB
+[vk] pipeline cache: cache/vk_pipelines.bin, 0.3 MB
+[hdr] no Windows HDR calibration profile found
+[vk] swapchain 1280x720, 4 images, present mode immediate (VSync mailbox; surface has immediate, fifo), window, display 60.00 Hz
+[pso] pipeline list: 49 pipelines (0 damaged and 0 repeated records dropped)
+[pso] pre-warm: 49 pipelines on 2 threads
+[vk] recorder thread on
+[start] the game (the step before: 1219 ms)
+[vk] gather bias: 0.00195312 of a texel (8 sub-texel bits)
+[vram] t=1.31 new block: 16 MB of memory type 0 (heap 0) in 0.2 ms on a game thread
+[splash] D:\Zelda-BotW\Savage Wind\Co-op\default_splash.jpg (1920x1080)
+[vk] presents on the calling thread
+[vk] plain presents made by the recorder thread, after the frame's submission
+[boot] picture up (87 ms to make)
+[mods] active overlay layers (1), highest priority first:
+[mods]   #1 SAVAGEWIND_ROMFS_OVERLAY (D:\Zelda-BotW\Savage Wind\Co-op\local\overlay)
+[mods]     no savagewind-mods.txt (no list of the mods in it): 1117 files, 55.9 MB; folders Actor, Model
+[mods] 1 mod loaded: try a problem without them first (docs/FAQ.md)
+[gamelib] D:\Zelda-BotW\Savage Wind\extracted\swgame.dll (game version 1.9.0, 308 sites)
+[gamelib] target: -march=x86-64-v3
+[gamelib]   main     7000000000-7001e98000 125144 functions
+[gamelib]   subsdk0  7001e98000-7002504000 13936 functions
+[gamelib]   sdk      7002504000-7003159000 40516 functions
+loaded main     at 7000000000 size 1e98000 syms 510
+loaded subsdk0  at 7001e98000 size 66c000 syms 10111
+loaded sdk      at 7002504000 size c55000 syms 23066
+[pso] pre-warm done in 1626 ms: 49 pipelines built, 0 built first by draws, 0 skipped (shaders missing or state unsupported); pipeline cache 49 hits, 0 misses
+relocated main     (223994 packed relative, 54 imports bound to host stubs)
+relocated subsdk0  (3424 packed relative, 2 imports bound to host stubs)
+relocated sdk      (15013 packed relative, 0 imports bound to host stubs)
+[cpu] 2 cores, 4 logical processors: all logical processors
+[coop] treelink: tree AI hook on
+[coop] hpgauge: max life hooks on / on
+[coop] thaw: 6 actor jobs wrapped
+main thread: prio 44, stack 0x100000, program 01007ef00011e000
+nn::init::Start at 7002614ee0 (init, init, fini)
+[dsu] enabled: 127.0.0.1:26760 (nonblocking)
+init sdk (DT_INIT 7002504400, 83 init_array entries)
+[sm] GetService lm
+[ipc] control 3 on lm (handle 103)
+[ipc] control 0 on lm (handle 103)
+[sm] GetService apm
+[sm] GetService appletOE
+[ipc] control 3 on appletOE (handle 105)
+[ipc] control 0 on appletOE (handle 105)
+[am] ICommonStateGetter cmd 900 (unhandled, ok; logged once)
+[am] ISelfController cmd 91 (unhandled, ok; logged once)
+[kernel] CreateThread entry=700264c470 stack=721f507fe0 prio=28 core 3 -> 10a
+[am] IWindowController cmd 10 (unhandled, ok; logged once)
+[am] ISelfController cmd 13 (unhandled, ok; logged once)
+[am] ISelfController cmd 16 (unhandled, ok; logged once)
+[sm] GetService aoc:u
+[sm] GetService ectx:aw
+[ipc] no HLE implementation for service 'ectx:aw', using logging stub
+[ipc] control 3 on ectx:aw (handle 10c)
+[ipc] control 0 on ectx:aw (handle 10c)
+[sm] GetService pctl
+[ipc] control 3 on pctl (handle 10d)
+[ipc] control 0 on pctl (handle 10d)
+[sm] GetService pctl:s
+[ipc] control 3 on pctl:s (handle 10e)
+[ipc] control 0 on pctl:s (handle 10e)
+[ipc] close session pctl:s (handle 10e)
+[sm] GetService pctl:a
+[ipc] control 3 on pctl:a (handle 10e)
+[ipc] control 0 on pctl:a (handle 10e)
+[ipc] close session pctl:a (handle 10e)
+[sm] GetService pctl:r
+[ipc] control 3 on pctl:r (handle 10e)
+[ipc] control 0 on pctl:r (handle 10e)
+[ipc] close session pctl:r (handle 10e)
+[pctl] IParentalControlService cmd 1 (ok)
+[sm] GetService time:u
+[ipc] control 3 on time:u (handle 10e)
+[ipc] control 0 on time:u (handle 10e)
+[time] shared memory mapped at 73cb112000
+[kernel] SetHeapSize request 3120 MB (limit 3328 MB)
+[kernel] guest heap backing: eager commit (sparse opt-in off)
+[kernel] SetHeapSize accepted: 3120 MB at 7240000000
+init subsdk0 (DT_INIT 7001e98020, 45 init_array entries)
+init main (DT_INIT 700000e8e0, 1040 init_array entries)
+[options] title menu: Downloadable Content is the Co-op button (3 button lists)
+[lm] D:/home/Cafe/U-King/trunk/Game/Lib/sead/engine/library/modules/src/basis/nin/seadRawPrintNin.cpp | PrintStringImpl |  | MainThread | 0000002e
+
+[am] ICommonStateGetter cmd 66 (unhandled, ok; logged once)
+[am] ISelfController cmd 14 (unhandled, ok; logged once)
+[am] ISelfController cmd 11 (unhandled, ok; logged once)
+[am] ISelfController cmd 12 (unhandled, ok; logged once)
+[sm] GetService fsp-srv
+[ipc] control 3 on fsp-srv (handle 111)
+[ipc] control 0 on fsp-srv (handle 111)
+[ipc] control 2 on fsp-srv (handle 111)
+[ipc] control 2 on fsp-srv (handle 112)
+[fs] romfs image D:\Zelda-BotW\Savage Wind\extracted/romfs: 14431 MB, laid out in 0.44 s
+[vk] no window image within 250 ms (1 times; not minimised, not focused): frame left out, swapchain made again
+[vk] swapchain 1280x720, 4 images, present mode immediate (VSync mailbox; surface has immediate, fifo), window, display 60.00 Hz
+[fs] Inventory clip layout: root 1280x720, pane 10.0 210.0 700.0x400.0, previous item x 56.0
+[glyphs] Controls page: the game's Switch
+[fs] HUD letters: 12 button letters use the icon font (archive 6348559 -> 6571547 bytes, pack +224 KB, 4271 ms)
+[window] focus gained (frame 0)
+[input] mouse held in the window (camera)
+[fs] title footer: "Mods installed 1" under the DLC line, Co-op button (Pa_SaveFile_07) (archive 14042056 -> 14076128 bytes)
+[fs] HUD letters: 7 font archive(s) with the letters' widths
+[input] mouse free
+[window] focus lost (frame 0)
+[window] focus gained (frame 0)
+[input] mouse held in the window (camera)
+[window] close requested (its close button, Alt+F4 or the desktop) (frame 0)
+window closed
+[nvn] command lists run on the submission thread

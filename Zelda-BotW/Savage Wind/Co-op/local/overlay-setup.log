@@ -1,0 +1,223 @@
+PROGRESS 1 reading the game files
+PROGRESS 3 reading the mods
+PROGRESS 8 finding the player looks
+warp points: 135
+held item puppets: 280
+carried object props: 27
+dye: Armor_045: Head_ftp on Mt_Head_045 | Armor_045_Head_Alb: cloth 42% (hue 204+-26)
+dye: Armor_055: Head_ftp on Mt_Head_055 | Armor_055_Head_Alb: cloth 36% (hue 127+-50)
+dye: Armor_116: Upper_ftp on Mt_Tunic_116 | Armor_116_Tunic_Alb: cloth 99% (hue 195+-20); Armor_116_Belt_B_Alb: no clear cloth; Armor_116_Gauntlets_Alb: no clear cloth; Armor_116_Glove_Alb: no clear cloth; Armor_116_UnderShirts_Alb: no clear cloth
+dye: Armor_160: Head_ftp on Mt_Eyeemm_160, Mt_Face_160, Mt_Head_160; Lower_ftp on Mt_Lower_160; Upper_ftp on Mt_Mant, Mt_Mant_B, Mt_Upper_160, Mt_Upper_Belt_160 | Armor_160_Head_Alb: cloth 74% (hue 228+-22); Armor_160_Lower_Alb: cloth 69% (hue 225+-45); Armor_160_Upper_Alb: cloth 44% (hue 224+-26)
+dye: Armor_170: Upper_ftp on Mt_Tshirt_170 | Armor_170_Upper_Alb: cloth 95% (hue 355+-20); Armor_170_Belt_B_Alb: no clear cloth
+dye: Armor_171: Upper_ftp on Mt_Upper_171, Mt_Upperemm_171 | Armor_171_Upper_Alb: cloth 34% (hue 289+-29); Armor_171_Head_Alb: no clear cloth; Armor_171_Lower_Alb: no clear cloth
+dye: Armor_172: Head_ftp on Mt_Eye_172, Mt_Head_172 | Armor_172_Head_Alb: cloth 33% (hue 238+-20)
+dye: Armor_174: Head_ftp on Mt_Head_174; Lower_ftp on Mt_Lower_174; Upper_ftp on Mt_Upper_174, Mt_Upper_Belt_174 | Armor_174_Head_Alb: cloth 84% (hue 140+-20); Armor_174_Lower_Alb: cloth 42% (hue 125+-20); Armor_174_Upper_Alb: cloth 53% (hue 127+-20)
+dye: Armor_175: Upper_ftp on Mt_Tshirt_175 | Armor_175_Upper_Alb: cloth 81% (hue 206+-20)
+dye: Armor_176: Head_ftp on Mt_Head_176 | Armor_176_Head_Alb: cloth 69% (hue 103+-47)
+dye: Armor_177: Head_ftp on Mt_Head | Armor_177_Head_Alb: cloth 50% (hue 217+-20)
+dye: Armor_179: Head_ftp on Mt_Head_179; Upper_ftp on Mt_Mant, Mt_Mant_B, Mt_Upper_179, Mt_Upperb_179 | Armor_179_Head_Alb: cloth 64% (hue 220+-20); Armor_179_Upper_Alb: cloth 30% (hue 221+-20); Armor_179_Lower_Alb: no clear cloth; Armor_179_Belt_Alb: no clear cloth
+dye: Armor_185: Lower_ftp on Mt_Lower_185 | Armor_185_Lower_Alb: cloth 37% (hue 219+-21); Armor_185_Head_Alb: no clear cloth; Armor_185_Upper_Alb: no clear cloth
+dye: Armor_200: Head_ftp on Mt_Head_200; Upper_ftp on Mt_Mant, Mt_Mant_B, Mt_Upper_200, Mt_Upper_Belt_200 | Armor_200_Head_Alb: cloth 99% (hue 146+-20); Armor_200_Upper_Alb: cloth 42% (hue 146+-20); Armor_200_Lower_Alb: no clear cloth
+dye: Armor_205: Head_ftp on Mt_Head_205; Upper_ftp on Mt_Belt_B_205, Mt_Upper_205 | Armor_205_Head_Alb: cloth 99% (hue 111+-21); Armor_205_Upper_Alb: cloth 66% (hue 75+-50); Armor_205_Lower_Alb: no clear cloth
+dye: Armor_210: Head_ftp on Mt_Head_210; Lower_ftp on Mt_Lower_210; Upper_ftp on Mt_Belt_B_210, Mt_Upper_210 | Armor_210_Head_Alb: cloth 81%; Armor_210_Lower_Alb: cloth 0%; Armor_210_Upper_Alb: cloth 25%
+dye: Armor_215: Head_ftp on Mt_Head_215; Upper_ftp on Mt_Belt_B_215, Mt_Mant, Mt_Mant_B, Mt_Upper_215 | Armor_215_Head_Alb: cloth 98% (hue 95+-20); Armor_215_Upper_Alb: cloth 28% (hue 96+-50); Armor_215_Lower_Alb: no clear cloth
+dye: Armor_225: Lower_ftp on Mt_Lower_225; Upper_ftp on Mt_Upper_225 | Armor_225_Lower_Alb: cloth 60% (hue 205+-25); Armor_225_Upper_Alb: cloth 36% (hue 187+-43); Armor_225_Head_Alb: no clear cloth; Armor_225_Belt_Alb: no clear cloth
+dye: Armor_230: Head_ftp on Mt_Head_230; Lower_ftp on Mt_Lower_230; Upper_ftp on Mt_Upper_230 | Armor_230_Head_Alb: cloth 75% (hue 95+-50); Armor_230_Lower_Alb: cloth 24% (hue 125+-20); Armor_230_Upper_Alb: cloth 65% (hue 94+-20); Armor_230_Belt_Alb: no clear cloth
+dye: 49 armor actors given dye AS lists
+dye: 19 undyeable armor models given dye data (Armor_045, Armor_055, Armor_116, Armor_160, Armor_170, Armor_171, Armor_172, Armor_174, Armor_175, Armor_176, Armor_177, Armor_179, Armor_185, Armor_200, Armor_205, Armor_210, Armor_215, Armor_225, Armor_230); no clear cloth, left with the cloth tint: Armor_022, Armor_024, Armor_025, Armor_026, Armor_027, Armor_028, Armor_029, Armor_056, Armor_115, Armor_173, Armor_178, Armor_180, Armor_220 (24.6 s)
+PROGRESS 10 building the co-op figures
+PROGRESS 10 figure 1/941
+PROGRESS 10 figure 6/941
+PROGRESS 10 figure 11/941
+PROGRESS 10 figure 16/941
+PROGRESS 11 figure 21/941
+PROGRESS 11 figure 26/941
+PROGRESS 11 figure 31/941
+PROGRESS 12 figure 36/941
+PROGRESS 12 figure 41/941
+PROGRESS 12 figure 46/941
+PROGRESS 13 figure 51/941
+PROGRESS 13 figure 56/941
+PROGRESS 13 figure 61/941
+PROGRESS 14 figure 66/941
+PROGRESS 14 figure 71/941
+PROGRESS 14 figure 76/941
+PROGRESS 15 figure 81/941
+PROGRESS 15 figure 86/941
+PROGRESS 15 figure 91/941
+PROGRESS 16 figure 96/941
+PROGRESS 16 figure 101/941
+PROGRESS 16 figure 106/941
+PROGRESS 17 figure 111/941
+PROGRESS 17 figure 116/941
+PROGRESS 17 figure 121/941
+PROGRESS 17 figure 126/941
+PROGRESS 18 figure 131/941
+PROGRESS 18 figure 136/941
+PROGRESS 18 figure 141/941
+PROGRESS 19 figure 146/941
+PROGRESS 19 figure 151/941
+PROGRESS 19 figure 156/941
+PROGRESS 20 figure 161/941
+PROGRESS 20 figure 166/941
+PROGRESS 20 figure 171/941
+PROGRESS 21 figure 176/941
+PROGRESS 21 figure 181/941
+PROGRESS 21 figure 186/941
+PROGRESS 22 figure 191/941
+PROGRESS 22 figure 196/941
+PROGRESS 22 figure 201/941
+PROGRESS 23 figure 206/941
+PROGRESS 23 figure 211/941
+PROGRESS 23 figure 216/941
+PROGRESS 24 figure 221/941
+PROGRESS 24 figure 226/941
+PROGRESS 24 figure 231/941
+PROGRESS 24 figure 236/941
+PROGRESS 25 figure 241/941
+PROGRESS 25 figure 246/941
+PROGRESS 25 figure 251/941
+PROGRESS 26 figure 256/941
+PROGRESS 26 figure 261/941
+PROGRESS 26 figure 266/941
+PROGRESS 27 figure 271/941
+PROGRESS 27 figure 276/941
+PROGRESS 27 figure 281/941
+PROGRESS 28 figure 286/941
+PROGRESS 28 figure 291/941
+PROGRESS 28 figure 296/941
+PROGRESS 29 figure 301/941
+PROGRESS 29 figure 306/941
+PROGRESS 29 figure 311/941
+PROGRESS 30 figure 316/941
+PROGRESS 30 figure 321/941
+PROGRESS 30 figure 326/941
+PROGRESS 31 figure 331/941
+PROGRESS 31 figure 336/941
+PROGRESS 31 figure 341/941
+PROGRESS 31 figure 346/941
+PROGRESS 32 figure 351/941
+PROGRESS 32 figure 356/941
+PROGRESS 32 figure 361/941
+PROGRESS 33 figure 366/941
+PROGRESS 33 figure 371/941
+PROGRESS 33 figure 376/941
+PROGRESS 34 figure 381/941
+PROGRESS 34 figure 386/941
+PROGRESS 34 figure 391/941
+PROGRESS 35 figure 396/941
+PROGRESS 35 figure 401/941
+PROGRESS 35 figure 406/941
+PROGRESS 36 figure 411/941
+PROGRESS 36 figure 416/941
+PROGRESS 36 figure 421/941
+PROGRESS 37 figure 426/941
+PROGRESS 37 figure 431/941
+PROGRESS 37 figure 436/941
+PROGRESS 38 figure 441/941
+PROGRESS 38 figure 446/941
+PROGRESS 38 figure 451/941
+PROGRESS 39 figure 456/941
+PROGRESS 39 figure 461/941
+PROGRESS 39 figure 466/941
+PROGRESS 39 figure 471/941
+PROGRESS 40 figure 476/941
+PROGRESS 40 figure 481/941
+PROGRESS 40 figure 486/941
+PROGRESS 41 figure 491/941
+PROGRESS 41 figure 496/941
+PROGRESS 41 figure 501/941
+PROGRESS 42 figure 506/941
+PROGRESS 42 figure 511/941
+PROGRESS 42 figure 516/941
+PROGRESS 43 figure 521/941
+PROGRESS 43 figure 526/941
+PROGRESS 43 figure 531/941
+PROGRESS 44 figure 536/941
+PROGRESS 44 figure 541/941
+PROGRESS 44 figure 546/941
+PROGRESS 45 figure 551/941
+PROGRESS 45 figure 556/941
+PROGRESS 45 figure 561/941
+PROGRESS 46 figure 566/941
+PROGRESS 46 figure 571/941
+PROGRESS 46 figure 576/941
+PROGRESS 46 figure 581/941
+PROGRESS 47 figure 586/941
+PROGRESS 47 figure 591/941
+PROGRESS 47 figure 596/941
+PROGRESS 48 figure 601/941
+PROGRESS 48 figure 606/941
+PROGRESS 48 figure 611/941
+PROGRESS 49 figure 616/941
+PROGRESS 49 figure 621/941
+PROGRESS 49 figure 626/941
+PROGRESS 50 figure 631/941
+PROGRESS 50 figure 636/941
+PROGRESS 50 figure 641/941
+PROGRESS 51 figure 646/941
+PROGRESS 51 figure 651/941
+PROGRESS 51 figure 656/941
+PROGRESS 52 figure 661/941
+PROGRESS 52 figure 666/941
+PROGRESS 52 figure 671/941
+PROGRESS 53 figure 676/941
+PROGRESS 53 figure 681/941
+PROGRESS 53 figure 686/941
+PROGRESS 53 figure 691/941
+PROGRESS 54 figure 696/941
+PROGRESS 54 figure 701/941
+PROGRESS 54 figure 706/941
+PROGRESS 55 figure 711/941
+PROGRESS 55 figure 716/941
+PROGRESS 55 figure 721/941
+PROGRESS 56 figure 726/941
+PROGRESS 56 figure 731/941
+PROGRESS 56 figure 736/941
+PROGRESS 57 figure 741/941
+PROGRESS 57 figure 746/941
+PROGRESS 57 figure 751/941
+PROGRESS 58 figure 756/941
+PROGRESS 58 figure 761/941
+PROGRESS 58 figure 766/941
+PROGRESS 59 figure 771/941
+PROGRESS 59 figure 776/941
+PROGRESS 59 figure 781/941
+PROGRESS 60 figure 786/941
+PROGRESS 60 figure 791/941
+PROGRESS 60 figure 796/941
+PROGRESS 61 figure 801/941
+PROGRESS 61 figure 806/941
+PROGRESS 61 figure 811/941
+PROGRESS 61 figure 816/941
+PROGRESS 62 figure 821/941
+PROGRESS 62 figure 826/941
+PROGRESS 62 figure 831/941
+PROGRESS 63 figure 836/941
+PROGRESS 63 figure 841/941
+PROGRESS 63 figure 846/941
+PROGRESS 64 figure 851/941
+PROGRESS 64 figure 856/941
+PROGRESS 64 figure 861/941
+PROGRESS 65 figure 866/941
+PROGRESS 65 figure 871/941
+PROGRESS 65 figure 876/941
+PROGRESS 66 figure 881/941
+PROGRESS 66 figure 886/941
+PROGRESS 66 figure 891/941
+PROGRESS 67 figure 896/941
+PROGRESS 67 figure 901/941
+PROGRESS 67 figure 906/941
+PROGRESS 68 figure 911/941
+PROGRESS 68 figure 916/941
+PROGRESS 68 figure 921/941
+PROGRESS 68 figure 926/941
+PROGRESS 69 figure 931/941
+PROGRESS 69 figure 936/941
+PROGRESS 69 figure 941/941
+voice keys: 75 voice/face AS, 149 keys
+PROGRESS 70 writing the actor list
+PROGRESS 75 building the horse figures
+PROGRESS 82 writing the tables
+D:\Zelda-BotW\Savage Wind\Co-op\local\overlay: {'Dm_CoopLinkE': 1829396, 'Dm_CoopLinkF': 3064192, 'Dm_CoopLinkS': 3064208, 'Dm_CoopSword': 3232, 'Dm_CoopGlider': 3252, 'Dm_CoopBody': 3224, 'Dm_CoopHorseBody': 3252, 'Dm_CoopGlideFx': 2448, 'Dm_CoopBoltFx': 2444, 'Dm_CoopStep': 2440, 'Dm_CoopEatSnd': 2448, 'Dm_CoopBombSnd': 2444, 'Dm_CoopMagneSnd': 2456, 'Dm_CoopBoom': 11820} + 508 weapon/shield/bow puppets + 419 armor puppets + 77 horse puppets, ActorInfo 8963 actors
+PROGRESS 100 done

@@ -1,0 +1,186 @@
+Enemy_AirOctarock 0 8
+Enemy_Assassin_Azito_Middle 10 600
+Enemy_Assassin_Azito_Middle_DLC2 10 600
+Enemy_Assassin_Junior 0 72
+Enemy_Assassin_Junior_Npc_001 0 72
+Enemy_Assassin_Junior_Npc_002 0 72
+Enemy_Assassin_Middle 10 400
+Enemy_Assassin_Middle_Quest 10 400
+Enemy_Assassin_Senior 10 300
+Enemy_Assassin_Shooter_Azito_Junior 0 64
+Enemy_Assassin_Shooter_Junior 0 64
+Enemy_Beamos_Static 8 1000
+Enemy_Bee_Swarm 1 2
+Enemy_Bee_Swarm_HeapMeasure 1 2
+Enemy_Bokoblin_Bone_Junior 4 1
+Enemy_Bokoblin_Bone_Junior_AllDay 4 1
+Enemy_Bokoblin_Bone_Junior_Head 10 1
+Enemy_Bokoblin_Bone_Junior_Head_AllDay 10 1
+Enemy_Bokoblin_Dark 8 720
+Enemy_Bokoblin_Gold 48 1080
+Enemy_Bokoblin_Guard_Junior 4 13
+Enemy_Bokoblin_Guard_Junior_Ambush 4 13
+Enemy_Bokoblin_Guard_Junior_TreeHouseTop 4 13
+Enemy_Bokoblin_Guard_Middle 4 72
+Enemy_Bokoblin_Guard_Middle_Ambush 4 72
+Enemy_Bokoblin_Guard_Middle_TreeHouseTop 4 72
+Enemy_Bokoblin_Junior 4 13
+Enemy_Bokoblin_Middle 4 72
+Enemy_Bokoblin_Senior 8 240
+Enemy_Chuchu_Electric_Junior 2 12
+Enemy_Chuchu_Electric_Middle 2 20
+Enemy_Chuchu_Electric_Senior 2 48
+Enemy_Chuchu_Fire_Junior 2 12
+Enemy_Chuchu_Fire_Middle 2 20
+Enemy_Chuchu_Fire_Senior 2 48
+Enemy_Chuchu_Ice_Junior 2 12
+Enemy_Chuchu_Ice_Middle 2 20
+Enemy_Chuchu_Ice_Senior 2 48
+Enemy_Chuchu_Junior 2 3
+Enemy_Chuchu_Middle 2 20
+Enemy_Chuchu_Senior 2 48
+Enemy_Ganon 60 8000
+Enemy_GanonBeast 72 8
+Enemy_GanonBeast_WeakPoint 0 1
+Enemy_GanonGrudge 0 1
+Enemy_GanonGrudge_01 0 30
+Enemy_GanonGrudge_02 0 1
+Enemy_Ganon_Lsword_Weapon 1 35
+Enemy_Ganon_Sword_Weapon_FL 1 35
+Enemy_Ganon_Sword_Weapon_FR 1 35
+Enemy_Ganon_Sword_Weapon_MR 1 35
+Enemy_Giant_Bone 60 1000
+Enemy_Giant_Bone_AllDay 60 1000
+Enemy_Giant_Bone_Arm_L 16
+Enemy_Giant_Bone_Chin 12
+Enemy_Giant_Bone_Eye 16 1000
+Enemy_Giant_Bone_Eye_AllDay 16 1000
+Enemy_Giant_Bone_Rib 12
+Enemy_Giant_Junior 24 600
+Enemy_Giant_Middle 48 800
+Enemy_Giant_Senior 72 1000
+Enemy_Golem_Fire 10 800
+Enemy_Golem_Fire_Lower_Arm_L 8
+Enemy_Golem_Fire_Lower_Arm_R 8
+Enemy_Golem_Fire_R 10 1600
+Enemy_Golem_Fire_R_Lower_Arm_L 60
+Enemy_Golem_Fire_R_Lower_Arm_R 60
+Enemy_Golem_Fire_R_Upper_Arm_L 60
+Enemy_Golem_Fire_R_Upper_Arm_R 60
+Enemy_Golem_Fire_Upper_Arm_L 8
+Enemy_Golem_Fire_Upper_Arm_R 8
+Enemy_Golem_Ice 10 800
+Enemy_Golem_Ice_Lower_Arm_L 8
+Enemy_Golem_Ice_Lower_Arm_R 8
+Enemy_Golem_Ice_Upper_Arm_L 8
+Enemy_Golem_Ice_Upper_Arm_R 8
+Enemy_Golem_Junior 10 300
+Enemy_Golem_Little 10 20
+Enemy_Golem_Little_Fire 10 20
+Enemy_Golem_Little_Ice 10 20
+Enemy_Golem_Lower_Arm_L 8
+Enemy_Golem_Lower_Arm_R 8
+Enemy_Golem_Middle 10 600
+Enemy_Golem_R_WeakPoint 0 100
+Enemy_Golem_Senior 10 900
+Enemy_Golem_Upper_Arm_L 8
+Enemy_Golem_Upper_Arm_R 8
+Enemy_Golem_WeakPoint 0 100
+Enemy_Golem_WeakPoint_02 0 100
+Enemy_Golem_WeakPoint_03 0 100
+Enemy_Guardian_A 0 1500
+Enemy_Guardian_A_Fixed_Moss 0 500
+Enemy_Guardian_A_Fixed_Sand 0 500
+Enemy_Guardian_A_Fixed_Snow 0 500
+Enemy_Guardian_A_Moss 0 1500
+Enemy_Guardian_A_Sand 0 1500
+Enemy_Guardian_A_Snow 0 1500
+Enemy_Guardian_B 0 1500
+Enemy_Guardian_B_Clean 0 1500
+Enemy_Guardian_C 0 1500
+Enemy_Guardian_C_Clean 0 1500
+Enemy_Guardian_Mini_Baby 12 13
+Enemy_Guardian_Mini_Baby_Dark 12 13
+Enemy_Guardian_Mini_Junior 0 100
+Enemy_Guardian_Mini_Junior_Dark 0 100
+Enemy_Guardian_Mini_Junior_DetachLineBeam 0 100
+Enemy_Guardian_Mini_Junior_Wipe 0 375
+Enemy_Guardian_Mini_Junior_Wipe_DetachLineBeam 0 375
+Enemy_Guardian_Mini_Middle 12 1500
+Enemy_Guardian_Mini_Middle_Dark 12 300
+Enemy_Guardian_Mini_Middle_DetachLineBeam 12 1500
+Enemy_Guardian_Mini_Practice 0 4
+Enemy_Guardian_Mini_Senior 12 3000
+Enemy_Guardian_Mini_Senior_Dark 12 600
+Enemy_Keese 4 1
+Enemy_Keese_AllDay 4 1
+Enemy_Keese_Electric 4 1
+Enemy_Keese_Electric_AllDay 4 1
+Enemy_Keese_Fire 4 1
+Enemy_Keese_Fire_AllDay 4 1
+Enemy_Keese_Ice 4 1
+Enemy_Keese_Ice_AllDay 4 1
+Enemy_Keese_Swarm 6 1
+Enemy_Keese_Swarm_AllDay 6 1
+Enemy_Keese_Swarm_AllDay_HeapMeasure 6 1
+Enemy_Keese_Swarm_HeapMeasure 6 1
+Enemy_Lizalfos_Bone_Junior 10 1
+Enemy_Lizalfos_Bone_Junior_Head 10 1
+Enemy_Lizalfos_Dark 20 864
+Enemy_Lizalfos_Electric 16 288
+Enemy_Lizalfos_Electric_ForestTower 16 288
+Enemy_Lizalfos_Fire 16 160
+Enemy_Lizalfos_Fire_Guard_Ambush 16 160
+Enemy_Lizalfos_Gold 40 1296
+Enemy_Lizalfos_Guard_Junior 4 50
+Enemy_Lizalfos_Guard_Junior_LongVisibility 4 50
+Enemy_Lizalfos_Guard_Middle 8 120
+Enemy_Lizalfos_Guard_Middle_LongVisibility 8 120
+Enemy_Lizalfos_Ice 16 288
+Enemy_Lizalfos_Junior 4 50
+Enemy_Lizalfos_Junior_Guard_Ambush 4 50
+Enemy_Lizalfos_Middle 8 120
+Enemy_Lizalfos_Middle_Guard_Ambush 8 120
+Enemy_Lizalfos_Senior 16 288
+Enemy_Lynel_Dark 30 5000
+Enemy_Lynel_Gold 60 7500
+Enemy_Lynel_Junior 15 2000
+Enemy_Lynel_Junior_Mountain 15 2000
+Enemy_Lynel_Middle 20 3000
+Enemy_Lynel_Senior 26 4000
+Enemy_Moriblin_Bone_Junior 10 2
+Enemy_Moriblin_Bone_Junior_Head 10 1
+Enemy_Moriblin_Dark 24 1080
+Enemy_Moriblin_Gold 48 1620
+Enemy_Moriblin_Junior 2 56
+Enemy_Moriblin_Middle 10 144
+Enemy_Moriblin_Senior 20 360
+Enemy_Moriblin_Senior_Volcano 20 360
+Enemy_Octarock 10 8
+Enemy_Octarock_Desert 10 8
+Enemy_Octarock_Forest 10 8
+Enemy_Octarock_Snow 10 8
+Enemy_Octarock_Stone 10 8
+Enemy_Sandworm 60 1500
+Enemy_SandwormR 100 1600
+Enemy_SiteBoss_Bow 0 800
+Enemy_SiteBoss_Bow_Castle 0 800
+Enemy_SiteBoss_Bow_R 0 500
+Enemy_SiteBoss_Lsword 0 800
+Enemy_SiteBoss_Lsword_Castle 0 800
+Enemy_SiteBoss_Lsword_R 0 500
+Enemy_SiteBoss_Lsword_Weapon 1 35
+Enemy_SiteBoss_Spear 0 800
+Enemy_SiteBoss_Spear_Castle 0 800
+Enemy_SiteBoss_Spear_R 0 500
+Enemy_SiteBoss_Spear_Weapon 1 100
+Enemy_SiteBoss_Sword 0 800
+Enemy_SiteBoss_Sword_Castle 0 800
+Enemy_SiteBoss_Sword_R 0 500
+Enemy_SiteBoss_Sword_Weapon 1 35
+Enemy_Wizzrobe_Electric 5 150
+Enemy_Wizzrobe_Electric_Senior 5 300
+Enemy_Wizzrobe_Fire 5 150
+Enemy_Wizzrobe_Fire_Senior 5 300
+Enemy_Wizzrobe_Ice 5 150
+Enemy_Wizzrobe_Ice_Senior 5 300

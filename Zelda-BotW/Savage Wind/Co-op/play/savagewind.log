@@ -1,0 +1,508 @@
+[savagewind] Savage Wind 0.7.1-beta.1 (commit b8b8621, tree 68bfbba, modified)
+[paths] data: D:\Zelda-BotW\Savage Wind\Co-op\play
+[settings] loaded D:\Zelda-BotW\Savage Wind\Co-op\play\savagewind.ini
+[settings] sparse_heap=off
+[start] achievements
+[start] checking the game files (the step before: 3 ms)
+[window] display 1: 24MB56 1920x1080 (primary)
+[window] display 2: Wide viewing angle & High density FlexView Display 1920x1080 1920x1080
+[window] display 1: desktop 1920x1080 (density 1.00, 60.00 Hz), 24 fullscreen sizes; offered: 1920x1080 640x360 960x540 1280x720 1600x900 1280x540 1708x720 1920x810 1280x800 1680x1050 640x480 800x600 1024x768 1280x1024
+[window] video driver windows
+[window] window 1280x720
+[dlss] NVIDIA's DLSS libraries are not next to savagewind.exe (the setup downloads them): DLSS off
+[vk] application version 0.7.101 (Savage Wind 0.7.1-beta.1)
+[vk] gpu 0: Intel(R) UHD Graphics 620 (api 1.3.215)
+[vk] selected GPU 0 (automatic)
+[vk] sparse heap auto: shared memory 4043 MB, under 6144 MB: the sparse heap
+[vk] GPU overlap on (the game's frame fence waited one frame late; SAVAGEWIND_GPU_OVERLAP=0: off)
+[vk] global memory the HUD reads: copied at translation (every pass, vertex data the HUD's)
+[vk] stars: 8x brightness, 3x size
+[vk] shader global memory: by address (storage buffer limit 1023 MB), the HUD's reads through copies
+[vk] queue family 0: flags 0xf, queues 1, present yes, sparse binding yes
+[vk] using Intel(R) UHD Graphics 620
+[vk] view format lists off
+[vk] sparse buffer capability: sparseBinding yes, sparseResidencyBuffer yes, address space 16711680 MB
+[vk] external host memory import: supported, minimum pointer alignment 4096 bytes
+[vk] memory heap 0: 4043 MB, flags 0x1
+[vk] memory type 0: heap 0, flags 0x1
+[vk] memory type 1: heap 0, flags 0x7
+[vk] memory type 2: heap 0, flags 0xf
+[vk] memory budget extension off
+[vk] memory priority off (set SAVAGEWIND_VK_MEMORY_PRIORITY=1 to enable)
+[vk] pageable device-local memory off
+[vk] GPU checkpoints on (a device loss logs the pass the GPU was in; SAVAGEWIND_VK_CHECKPOINTS=0: off)
+[vk] provoking vertex: last (as NVN)
+[vk] pipelines made one at a time (#1502)
+[vk] driver: Intel Corporation Intel driver (id 5), ASTC sampled by the GPU
+[vk] maintenance5 not supported
+[vk] sparse buffer feature enablement unavailable on selected queue/device; nonresident strict no
+[vk] graphics pipeline libraries off
+[vk] attachment feedback loops off on Intel GPUs (target copies)
+[fsr] AMD FSR API: upscaler versions 3.1.6, 2.3.4 (FSR 4: AMD Radeon only)
+[vk] sparse heap path: disabled, adapter "Intel(R) UHD Graphics 620", vendor 0x8086, type integrated, setting off, override unset, host-import probe not run
+[vram] blocks ahead of need: automatic (from the first block over 2 ms); video memory 4043 MB, budget 3639 MB (VK_EXT_memory_budget), in use 8 MB, blocks of 64 MB
+[vk] pipeline cache: cache/vk_pipelines.bin, 0.3 MB
+[hdr] no Windows HDR calibration profile found
+[vk] swapchain 1280x720, 4 images, present mode immediate (VSync mailbox; surface has immediate, fifo), window, display 60.00 Hz
+[pso] pipeline list: 49 pipelines (0 damaged and 0 repeated records dropped)
+[pso] pre-warm: 49 pipelines on 2 threads
+[vk] recorder thread on
+[start] the game (the step before: 985 ms)
+[vk] gather bias: 0.00195312 of a texel (8 sub-texel bits)
+[vram] t=1.04 new block: 16 MB of memory type 0 (heap 0) in 0.1 ms on a game thread
+[splash] D:\Zelda-BotW\Savage Wind\Co-op\default_splash.jpg (1920x1080)
+[vk] presents on the calling thread
+[vk] plain presents made by the recorder thread, after the frame's submission
+[pso] pre-warm done in 97 ms: 49 pipelines built, 0 built first by draws, 0 skipped (shaders missing or state unsupported); pipeline cache 49 hits, 0 misses
+[boot] picture up (28 ms to make)
+[mods] active overlay layers (1), highest priority first:
+[mods]   #1 SAVAGEWIND_ROMFS_OVERLAY (D:\Zelda-BotW\Savage Wind\Co-op\local\overlay)
+[mods]     no savagewind-mods.txt (no list of the mods in it): 1117 files, 55.9 MB; folders Actor, Model
+[mods] 1 mod loaded: try a problem without them first (docs/FAQ.md)
+[gamelib] D:\Zelda-BotW\Savage Wind\extracted\swgame.dll (game version 1.9.0, 308 sites)
+[gamelib] target: -march=x86-64-v3
+[gamelib]   main     7000000000-7001e98000 125144 functions
+[gamelib]   subsdk0  7001e98000-7002504000 13936 functions
+[gamelib]   sdk      7002504000-7003159000 40516 functions
+loaded main     at 7000000000 size 1e98000 syms 510
+loaded subsdk0  at 7001e98000 size 66c000 syms 10111
+loaded sdk      at 7002504000 size c55000 syms 23066
+relocated main     (223994 packed relative, 54 imports bound to host stubs)
+relocated subsdk0  (3424 packed relative, 2 imports bound to host stubs)
+relocated sdk      (15013 packed relative, 0 imports bound to host stubs)
+[cpu] 2 cores, 4 logical processors: all logical processors
+[coop] treelink: tree AI hook on
+[coop] hpgauge: max life hooks on / on
+[coop] thaw: 6 actor jobs wrapped
+main thread: prio 44, stack 0x100000, program 01007ef00011e000
+nn::init::Start at 7002614ee0 (init, init, fini)
+[dsu] enabled: 127.0.0.1:26760 (nonblocking)
+init sdk (DT_INIT 7002504400, 83 init_array entries)
+[sm] GetService lm
+[ipc] control 3 on lm (handle 103)
+[ipc] control 0 on lm (handle 103)
+[sm] GetService apm
+[sm] GetService appletOE
+[ipc] control 3 on appletOE (handle 105)
+[ipc] control 0 on appletOE (handle 105)
+[am] ICommonStateGetter cmd 900 (unhandled, ok; logged once)
+[am] ISelfController cmd 91 (unhandled, ok; logged once)
+[kernel] CreateThread entry=700264c470 stack=7223297fe0 prio=28 core 3 -> 10a
+[am] IWindowController cmd 10 (unhandled, ok; logged once)
+[am] ISelfController cmd 13 (unhandled, ok; logged once)
+[am] ISelfController cmd 16 (unhandled, ok; logged once)
+[sm] GetService aoc:u
+[sm] GetService ectx:aw
+[ipc] no HLE implementation for service 'ectx:aw', using logging stub
+[ipc] control 3 on ectx:aw (handle 10c)
+[ipc] control 0 on ectx:aw (handle 10c)
+[sm] GetService pctl
+[ipc] control 3 on pctl (handle 10d)
+[ipc] control 0 on pctl (handle 10d)
+[sm] GetService pctl:s
+[ipc] control 3 on pctl:s (handle 10e)
+[ipc] control 0 on pctl:s (handle 10e)
+[ipc] close session pctl:s (handle 10e)
+[sm] GetService pctl:a
+[ipc] control 3 on pctl:a (handle 10e)
+[ipc] control 0 on pctl:a (handle 10e)
+[ipc] close session pctl:a (handle 10e)
+[sm] GetService pctl:r
+[ipc] control 3 on pctl:r (handle 10e)
+[ipc] control 0 on pctl:r (handle 10e)
+[ipc] close session pctl:r (handle 10e)
+[pctl] IParentalControlService cmd 1 (ok)
+[sm] GetService time:u
+[ipc] control 3 on time:u (handle 10e)
+[ipc] control 0 on time:u (handle 10e)
+[time] shared memory mapped at 70ebd8d000
+[kernel] SetHeapSize request 3120 MB (limit 3328 MB)
+[kernel] guest heap backing: eager commit (sparse opt-in off)
+[kernel] SetHeapSize accepted: 3120 MB at 7240000000
+init subsdk0 (DT_INIT 7001e98020, 45 init_array entries)
+init main (DT_INIT 700000e8e0, 1040 init_array entries)
+[options] title menu: Downloadable Content is the Co-op button (3 button lists)
+[lm] D:/home/Cafe/U-King/trunk/Game/Lib/sead/engine/library/modules/src/basis/nin/seadRawPrintNin.cpp | PrintStringImpl |  | MainThread | 0000002e
+
+[am] ICommonStateGetter cmd 66 (unhandled, ok; logged once)
+[am] ISelfController cmd 14 (unhandled, ok; logged once)
+[am] ISelfController cmd 11 (unhandled, ok; logged once)
+[am] ISelfController cmd 12 (unhandled, ok; logged once)
+[sm] GetService fsp-srv
+[ipc] control 3 on fsp-srv (handle 111)
+[ipc] control 0 on fsp-srv (handle 111)
+[ipc] control 2 on fsp-srv (handle 111)
+[ipc] control 2 on fsp-srv (handle 112)
+[fs] romfs image D:\Zelda-BotW\Savage Wind\extracted/romfs: 14431 MB, laid out in 2.58 s
+[vk] no window image within 250 ms (1 times; not minimised, not focused): frame left out, swapchain made again
+[vk] swapchain 1280x720, 4 images, present mode immediate (VSync mailbox; surface has immediate, fifo), window, display 60.00 Hz
+[fs] Inventory clip layout: root 1280x720, pane 10.0 210.0 700.0x400.0, previous item x 56.0
+[glyphs] Controls page: the game's Switch
+[vk] recorder: a wait for a drain took 255 ms
+[fs] HUD letters: 12 button letters use the icon font (archive 6348559 -> 6571547 bytes, pack +224 KB, 3799 ms)
+[fs] title footer: "Mods installed 1" under the DLC line, Co-op button (Pa_SaveFile_07) (archive 14042056 -> 14076128 bytes)
+[fs] HUD letters: 7 font archive(s) with the letters' widths
+[fs] overlay: 87 ResourceSizeTable entries grown for files bigger than the game's own
+[fs] ResourceSizeTable: 5876 model entries grown by 64 KB
+[fs] overlay: 4462 ResourceSizeTable entries added or grown for its 94963 files
+[fs] voices, HUD layout and mods: 90 files bigger than the game's own, 89 ResourceSizeTable entries grown (82298 KB in all)
+[fs] shrine sensor: 4 channels known, volume 100% (live)
+[fs] overlay: 99 romfs files replaced
+[fs] overlay: 1029 new romfs files
+[fs] romfs index: 42091 files
+[fs] romfs reads: 1 (0 KB)
+[fs] romfs reads: 2 (0 KB)
+[fs] romfs reads: 4 (36 KB)
+[vk] Intel(R) UHD Graphics 620, swapchain 1280x720
+[nvn] device initialized
+[nvn] window origin mode 1
+[nvn] window with 2 textures
+[kernel] CreateThread entry=700264c470 stack=722cc76fe0 prio=30 core -2 -> 118
+[kernel] CreateThread entry=700264c470 stack=720ff17fe0 prio=48 core -2 -> 119
+[kernel] CreateThread entry=700264c470 stack=7217ffcfe0 prio=43 core -2 -> 11a
+[sm] GetService hid
+[ipc] control 3 on hid (handle 11b)
+[input] GetNpadStyleSet id 0
+[input] GetNpadState id 0 lr 7000eb1afc
+[motion] six-axis sensor handles for npad 0 (style 0x1): 1
+[input] GetNpadStyleSet id 0x1
+[input] GetNpadStyleSet id 0x2
+[input] GetNpadStyleSet id 0x3
+[kernel] CreateThread entry=700264c470 stack=722ddd2fe0 prio=44 core -2 -> 11e
+[am] GetDesiredLanguage -> de
+[am] GetDesiredLanguage -> de
+[sm] GetService acc:u0
+[ipc] control 3 on acc:u0 (handle 11e)
+[ipc] control 0 on acc:u0 (handle 11e)
+[acc] acc:u0 cmd 160 (ok)
+[svc] aoc:u cmd 50 (ok)
+[kernel] CreateThread entry=700264c470 stack=7210633fe0 prio=44 core -2 -> 11f
+[kernel] CreateThread entry=700264c470 stack=72031c9fe0 prio=44 core -2 -> 120
+[kernel] CreateThread entry=700264c470 stack=7218d0dfe0 prio=44 core -2 -> 121
+[kernel] CreateThread entry=700264c470 stack=7213de8fe0 prio=45 core -2 -> 122
+[kernel] CreateThread entry=700264c470 stack=722dbe8fe0 prio=47 core -2 -> 123
+[kernel] CreateThread entry=700264c470 stack=7208d4efe0 prio=47 core -2 -> 124
+[kernel] CreateThread entry=700264c470 stack=7228fdcfe0 prio=48 core -2 -> 125
+[kernel] CreateThread entry=700264c470 stack=72014f7fe0 prio=48 core -2 -> 126
+[kernel] CreateThread entry=700264c470 stack=722672dfe0 prio=48 core -2 -> 127
+[kernel] CreateThread entry=700264c470 stack=720e599fe0 prio=48 core -2 -> 128
+[fs] romfs reads: 8 (2634 KB)
+[aoc] ListAddOnContent(0, 2): 2 of 2
+[aoc] PrepareAddOnContent 1
+[fs] romfs reads: 16 (25562 KB)
+[fs] romfs image D:\Zelda-BotW\Savage Wind\extracted/aoc1: 1325 MB, laid out in 3.17 s
+[fs] romfs index: 7094 files
+[fs] add-on content 1: D:\Zelda-BotW\Savage Wind\extracted/aoc1
+[options] title menu: Downloadable Content back in 3 button lists (add-on content mounted)
+[aoc] PrepareAddOnContent 1
+[fs] add-on content 1: D:\Zelda-BotW\Savage Wind\extracted/aoc1
+[svc] aoc:u cmd 11 (ok)
+[nvn] command lists run on the submission thread
+[audren-sdk] OpenAudioRenderer 48000 Hz, 240 samples, 30 mix buffers, 96 voices, 14 effects, device 1, mode 1, work 0x68000 -> 0
+[audio] renderer output on the default device "Lautsprecher/Kopfhörer (Realtek(R) Audio)" (2 ch), gain 1.000
+[kernel] CreateThread entry=700264c470 stack=7233847fe0 prio=28 core 3 -> 129
+[kernel] CreateThread entry=700264c470 stack=7230c53fe0 prio=28 core 3 -> 12a
+[audren] device 48000 Hz (2 ch), 480 frames/period; queue target 1200 samples (2 ch)
+[kernel] CreateThread entry=700264c470 stack=7204f80fe0 prio=31 core 1 -> 12b
+[kernel] CreateThread entry=700264c470 stack=7238b4ffe0 prio=32 core 1 -> 12c
+[sm] GetService audren:u
+[ipc] control 3 on IAudioDevice (handle 12e)
+[ipc] close session IAudioDevice (handle 12e)
+[ipc] control 3 on IAudioDevice (handle 12e)
+[ipc] close session IAudioDevice (handle 12e)
+[ipc] control 3 on IAudioDevice (handle 12e)
+[ipc] close session IAudioDevice (handle 12e)
+[ipc] control 3 on IAudioDevice (handle 12e)
+[ipc] close session IAudioDevice (handle 12e)
+[kernel] CreateThread entry=700264c470 stack=72257fcfe0 prio=46 core -2 -> 12e
+[ipc] close session IAudioDevice (handle 12f)
+[ipc] close session IAudioDevice (handle 12f)
+[kernel] CreateThread entry=700264c470 stack=72252affe0 prio=36 core -2 -> 12f
+[kernel] CreateThread entry=700264c470 stack=72077c0fe0 prio=47 core -2 -> 132
+[kernel] CreateThread entry=700264c470 stack=7217acbfe0 prio=44 core -2 -> 133
+[kernel] CreateThread entry=700264c470 stack=722cf43fe0 prio=44 core -2 -> 134
+[kernel] CreateThread entry=700264c470 stack=7224b77fe0 prio=44 core -2 -> 135
+[kernel] CreateThread entry=700264c470 stack=7211000fe0 prio=44 core -2 -> 136
+[kernel] CreateThread entry=700264c470 stack=722d05cfe0 prio=44 core -2 -> 137
+[kernel] CreateThread entry=700264c470 stack=72324a6fe0 prio=44 core -2 -> 138
+[kernel] CreateThread entry=700264c470 stack=7229979fe0 prio=48 core -2 -> 139
+[kernel] CreateThread entry=700264c470 stack=721458afe0 prio=48 core -2 -> 13a
+[kernel] CreateThread entry=700264c470 stack=722bd32fe0 prio=48 core -2 -> 13b
+[kernel] CreateThread entry=700264c470 stack=72178c4fe0 prio=48 core -2 -> 13c
+[kernel] CreateThread entry=700264c470 stack=7210d3cfe0 prio=46 core -2 -> 13d
+[fs] mounted host directory D:\Zelda-BotW\Savage Wind\Co-op\play\save/save_0
+[sm] GetService nfp:user
+[ipc] control 3 on nfp:user (handle 13e)
+[ipc] control 0 on nfp:user (handle 13e)
+[ipc] control 2 on nfp:user (handle 13e)
+[ipc] control 2 on nfp:user (handle 13f)
+[ipc] control 2 on nfp:user (handle 140)
+[nfp] cmd 0 -> 0, reader 0
+[nfp] cmd 2 -> 0, reader 0
+[nfp] cmd 21 -> 0, reader 0
+[nfp] cmd 17 -> 0, reader 0
+[nfp] cmd 18 -> 0, reader 0
+[kernel] CreateThread entry=700264c470 stack=722c326fe0 prio=45 core -2 -> 146
+[kernel] CreateThread entry=700264c470 stack=723f0d4fe0 prio=45 core -2 -> 147
+[kernel] CreateThread entry=700264c470 stack=7222e6bfe0 prio=48 core -2 -> 148
+[kernel] CreateThread entry=700264c470 stack=721fd1ffe0 prio=48 core -2 -> 149
+[kernel] CreateThread entry=700264c470 stack=723674dfe0 prio=48 core -2 -> 14a
+[kernel] CreateThread entry=700264c470 stack=720a9ccfe0 prio=45 core -2 -> 148
+[time] StandardUserSystemClock::GetCurrentTime (host clock)
+[kernel] CreateThread entry=700264c470 stack=721f2f8fe0 prio=48 core -2 -> 14b
+[cam] view camera 72eb588de8 eye 0.00 0.00 1001.00, 996.3 m from the last one's (72eb482538), frame 0
+[nfp] cmd 1 -> 0, reader 6
+[ipc] close session nfp:user (handle 141)
+[ipc] close session nfp:user (handle 140)
+[ipc] close session nfp:user (handle 13f)
+[ipc] close session nfp:user (handle 13e)
+[sm] GetService nfp:user
+[ipc] control 3 on nfp:user (handle 13e)
+[ipc] control 0 on nfp:user (handle 13e)
+[ipc] control 2 on nfp:user (handle 13e)
+[ipc] control 2 on nfp:user (handle 13f)
+[ipc] control 2 on nfp:user (handle 140)
+[nfp] cmd 0 -> 0, reader 0
+[nfp] cmd 2 -> 0, reader 0
+[nfp] cmd 21 -> 0, reader 0
+[nfp] cmd 17 -> 0, reader 0
+[nfp] cmd 18 -> 0, reader 0
+[coop] multi: up to 7 extra avatars (18256 bytes of state each)
+[nvn] window present interval 2
+[nvn] ReportCounter type 16
+[nvn] ReportCounter type 0
+[vk] clears folded into the load op: on
+[vk] color targets a pass doesn't draw into left out of it: off
+[vk] pass barriers hold back only fragment work where they can: off
+[vk] cube-compatible arrays: every square array of 6+ layers
+[vram] t=72.17 new block: 32 MB of memory type 0 (heap 0) in 1.9 ms on a game thread
+[vk] CPU preparation experiments: mask 3312 (material cache mode 0)
+[am] ICommonStateGetter cmd 54 (unhandled, ok; logged once)
+[am] IApplicationFunctions cmd 67 (unhandled, ok; logged once)
+[vk] constant buffers: copied per list (SAVAGEWIND_VK_UBO_DIRECT=1: in place)
+[kernel] CreateThread entry=700264c470 stack=722b964fe0 prio=48 core -2 -> 14e
+[vk] samplers: 1 (driver limit 4000)
+[boot] picture fading 71.23 s after the start (frame 0, time limit, 1 draws a frame)
+[am] ICommonStateGetter cmd 50 (unhandled, ok; logged once)
+[boot] picture gone 71.73 s after the start (frame 4)
+[vk] acquire blocked 52ms
+[nfp] cmd 1 -> 0, reader 6
+[ipc] close session nfp:user (handle 141)
+[ipc] close session nfp:user (handle 140)
+[ipc] close session nfp:user (handle 13f)
+[ipc] close session nfp:user (handle 13e)
+[sm] GetService nfp:user
+[ipc] control 3 on nfp:user (handle 13e)
+[ipc] control 0 on nfp:user (handle 13e)
+[ipc] control 2 on nfp:user (handle 13e)
+[ipc] control 2 on nfp:user (handle 13f)
+[ipc] control 2 on nfp:user (handle 140)
+[nfp] cmd 0 -> 0, reader 0
+[nfp] cmd 2 -> 0, reader 0
+[nfp] cmd 21 -> 0, reader 0
+[nfp] cmd 17 -> 0, reader 0
+[nfp] cmd 18 -> 0, reader 0
+[vk] command counts: 0:388 1:572 2:358 3:57 4:957 5:147 6:147 7:120 9:120 10:57 11:57 12:57 13:4606 15:57 17:30 18:30 19:150 20:419 21:419 22:419 23:147 28:120 33:89 35:1 38:57 48:30 51:448 54:150 61:120
+[vk] t=74.4 frame 30 14.5 fps max 191ms (57 draws, 0 skipped, 61 passes, 0 dispatches, 3736 flushes, wait 0ms, compile 0 (warm 6), fbcopy 0 (+0 live), upload 9.1MB, sets 114 (0 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 30 (29 same), gcopy 0 hit 168 miss (0.0 MB), clears folded 31)
+[phys] world 0x72dfac2720: deactivation at the console's pace
+[phys] world 0x72dfac4a20: deactivation at the console's pace
+[options] title menu buttons: Pa_SaveFile_00=0x69(y -40, screen 0) Pa_SaveFile_01=0x6a(y -80, screen 0) Pa_SaveFileHardMode_00=0x6f hidden(y -80, screen 0) Pa_SaveFile_02=0x6b(y -120, screen 0) Pa_SaveFile_03=0x6c(y -160, screen 0) Pa_SaveFile_04=0x6d(y -200, screen 0) Pa_SaveFile_05=0x6e(y -240, screen 0) Pa_SaveFile_07=0(y -320, screen 0)
+[options] title menu: 7 buttons, 40 apart, the first at 15 (footer room)
+[vk] vertex data the CPU rewrites while it is read: its regions learned and copied
+[options] title menu buttons: Pa_SaveFile_00=0x69(y -40, screen 20) Pa_SaveFile_01=0x6a(y -25, screen 35) Pa_SaveFileHardMode_00=0x6f(y -80, screen -60) Pa_SaveFile_02=0x6b(y -65, screen -45) Pa_SaveFile_07=0(y -105, screen -85) Pa_SaveFile_03=0x6c(y -145, screen -125) Pa_SaveFile_04=0x6d(y -185, screen -165) Pa_SaveFile_05=0x6e hidden(y -225, screen -205)
+[coop] swordbolt: element frame step replaced (first call)
+[perf] PDH GPU engine counters (any vendor)
+[perf] PDH 324 engine instances; e.g. "pid_11572_luid_0x00000000_0x0001BF82_phys_0_eng_0_engtype_3D"; 3D sum 0.0
+[vk] guest heap memory type 0 on heap 0 (4043 MB, flags 0x1)
+[vk] guest heap imported for shader global memory: 3120 MB
+[vk] command counts: 0:583 1:831 2:538 3:114 4:1500 5:233 6:233 7:188 9:188 10:114 11:114 12:114 13:7034 15:114 17:45 18:45 19:253 20:650 21:650 22:650 23:233 28:188 33:129 35:9 38:114 48:91 51:699 54:225 61:188
+[vk] t=79.4 frame 45 3.0 fps max 3714ms (57 draws, 0 skipped, 65 passes, 0 dispatches, 30 flushes, wait 0ms, compile 0 (warm 9), fbcopy 0 (+0 live), upload 1.8MB, sets 114 (39 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 61 (53 same), gcopy 58 hit 104 miss (0.0 MB), clears folded 24)
+[vk] heap copy in video memory: off (not a discrete GPU, 4043 MB of video memory, heap 3120 MB, write watch yes)
+[vk] command counts: 0:891 1:1337 2:818 3:1134 4:4368 5:889 6:889 7:524 9:524 10:1134 11:1134 12:926 13:13834 15:1134 17:73 18:73 19:1177 20:1742 21:1742 22:1742 23:889 28:524 33:213 35:121 38:1134 48:1407 51:1791 54:365 61:524
+[vk] t=81.4 frame 73 14.0 fps max 692ms (1020 draws, 0 skipped, 924 passes, 0 dispatches, 56 flushes, wait 688ms, compile 0 (warm 2), fbcopy 0 (+0 live), upload 0.4MB, sets 2040 (1341 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 1316 (1092 same), gcopy 2068 hit 948 miss (0.3 MB), clears folded 168)
+[time] StandardUserSystemClock::GetCurrentTime (host clock)
+[kernel] CreateThread entry=700264c470 stack=720a56cfe0 prio=48 core -2 -> 14e
+[vk] t=83.4 frame 109 17.7 fps max 290ms (2721 draws, 0 skipped, 2455 passes, 0 dispatches, 72 flushes, wait 0ms, compile 0 (warm 5), fbcopy 0 (+0 live), upload 11.9MB, sets 5442 (3398 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 2672 (1824 same), gcopy 5938 hit 2898 miss (2.0 MB), clears folded 643)
+[vk] t=85.5 frame 142 16.1 fps max 777ms (3579 draws, 0 skipped, 3168 passes, 0 dispatches, 66 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 13.8MB, sets 7158 (4487 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 3168 (1980 same), gcopy 7950 hit 3990 miss (3.1 MB), clears folded 891)
+[vk] t=87.5 frame 192 24.6 fps max 201ms (5600 draws, 0 skipped, 4800 passes, 0 dispatches, 100 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 21.1MB, sets 11200 (7143 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 4800 (3000 same), gcopy 12400 hit 6400 miss (4.9 MB), clears folded 1350)
+[achievements] 46870 game data flags in memory, read every 500 ms
+[kernel] CreateThread entry=700264c470 stack=7228519fe0 prio=48 core -2 -> 151
+[vk] t=89.5 frame 251 29.4 fps max 85ms (6652 draws, 0 skipped, 5664 passes, 0 dispatches, 118 flushes, wait 80ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 24.9MB, sets 13304 (8473 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5664 (3540 same), gcopy 14720 hit 7640 miss (5.8 MB), clears folded 1593)
+[draw distance] Potato: ConstraintDummy at the game's own distance
+[draw distance] Potato: ConstraintDummy at the game's own distance
+[draw distance] Potato: Area at the game's own distance
+[draw distance] Potato: IceWall at the game's own distance
+[draw distance] Potato: IceWall at the game's own distance
+[vk] t=91.5 frame 306 27.5 fps max 90ms (6159 draws, 0 skipped, 5280 passes, 0 dispatches, 110 flushes, wait 0ms, compile 0 (warm 4), fbcopy 0 (+0 live), upload 24.2MB, sets 12318 (7811 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5280 (3300 same), gcopy 13603 hit 7038 miss (5.4 MB), clears folded 1485)
+[vk] t=93.5 frame 351 22.4 fps max 137ms (5171 draws, 0 skipped, 4320 passes, 0 dispatches, 90 flushes, wait 0ms, compile 0 (warm 1), fbcopy 0 (+0 live), upload 19.1MB, sets 10342 (6609 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 4320 (2700 same), gcopy 11377 hit 6022 miss (4.5 MB), clears folded 1215)
+[vram] frame 390: 3517 MB in blocks, 147 MB allocated, of 3635 MB budget (images the GPU draws 14 MB, from guest memory 5 MB, 0 MB of them unused for 240+ frames; the rest buffers and the heap copy): 1 images (0 MB) let go; 1 let go so far (0 MB), 0 made again
+[vk] t=95.6 frame 412 30.0 fps max 65ms (6954 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.8MB, sets 13908 (8892 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15311 hit 8052 miss (6.0 MB), clears folded 1647)
+[vk] t=97.6 frame 473 30.0 fps max 37ms (6954 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.8MB, sets 13908 (8886 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15311 hit 8052 miss (6.0 MB), clears folded 1647)
+[vk] t=99.6 frame 533 30.0 fps max 45ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8747 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[input] GetNpadState id 0 lr 7000eb1afc
+[vk] t=101.6 frame 593 30.0 fps max 36ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8754 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=103.6 frame 653 30.0 fps max 39ms (6853 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13706 (8769 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15086 hit 7946 miss (5.9 MB), clears folded 1620)
+[vk] t=105.7 frame 708 26.5 fps max 228ms (6261 draws, 0 skipped, 5280 passes, 0 dispatches, 110 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 23.3MB, sets 12522 (7952 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5280 (3300 same), gcopy 13787 hit 7242 miss (5.4 MB), clears folded 1485)
+[vk] t=107.7 frame 757 23.9 fps max 195ms (5478 draws, 0 skipped, 4704 passes, 0 dispatches, 98 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 21.3MB, sets 10956 (6959 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 4704 (2940 same), gcopy 12123 hit 6252 miss (4.8 MB), clears folded 1323)
+[vk] t=109.7 frame 801 22.0 fps max 194ms (4964 draws, 0 skipped, 4224 passes, 0 dispatches, 88 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 18.6MB, sets 9928 (6323 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 4224 (2640 same), gcopy 10984 hit 5704 miss (4.3 MB), clears folded 1188)
+[vk] t=111.9 frame 830 13.5 fps max 828ms (3248 draws, 0 skipped, 2784 passes, 0 dispatches, 58 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 12.2MB, sets 6496 (4146 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 2784 (1740 same), gcopy 7192 hit 3712 miss (2.8 MB), clears folded 783)
+[vk] t=116.4 frame 836 1.3 fps max 4229ms (672 draws, 0 skipped, 576 passes, 0 dispatches, 12 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 2.5MB, sets 1344 (857 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 576 (360 same), gcopy 1488 hit 768 miss (0.6 MB), clears folded 162)
+[vk] acquire blocked 88ms
+[vk] acquire blocked 67ms
+[vk] acquire blocked 80ms
+[vk] acquire blocked 126ms
+[vk] t=118.4 frame 879 21.0 fps max 240ms (4816 draws, 0 skipped, 4128 passes, 0 dispatches, 86 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 18.1MB, sets 9632 (6138 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 4128 (2580 same), gcopy 10664 hit 5504 miss (4.2 MB), clears folded 1161)
+[vk] t=120.5 frame 934 26.1 fps max 110ms (6160 draws, 0 skipped, 5280 passes, 0 dispatches, 110 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 23.2MB, sets 12320 (7859 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5280 (3300 same), gcopy 13640 hit 7040 miss (5.4 MB), clears folded 1485)
+[vk] t=122.7 frame 973 18.3 fps max 610ms (4368 draws, 0 skipped, 3744 passes, 0 dispatches, 78 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 16.5MB, sets 8736 (5553 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 3744 (2340 same), gcopy 9672 hit 4992 miss (3.8 MB), clears folded 1053)
+[vk] acquire blocked 33ms
+[vk] acquire blocked 77ms
+[vk] acquire blocked 33ms
+[vk] t=124.7 frame 1010 18.4 fps max 305ms (4144 draws, 0 skipped, 3552 passes, 0 dispatches, 74 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 15.6MB, sets 8288 (5286 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 3552 (2220 same), gcopy 9176 hit 4736 miss (3.6 MB), clears folded 999)
+[vk] t=126.7 frame 1058 23.6 fps max 123ms (5376 draws, 0 skipped, 4608 passes, 0 dispatches, 96 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 20.2MB, sets 10752 (6861 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 4608 (2880 same), gcopy 11904 hit 6144 miss (4.7 MB), clears folded 1296)
+[vk] t=128.7 frame 1112 26.8 fps max 118ms (6090 draws, 0 skipped, 5184 passes, 0 dispatches, 108 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 22.8MB, sets 12180 (7762 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5184 (3240 same), gcopy 13476 hit 6996 miss (5.3 MB), clears folded 1458)
+[input] GetNpadState id 0 lr 7000eb1afc
+[vk] t=130.8 frame 1165 26.1 fps max 120ms (5853 draws, 0 skipped, 5088 passes, 0 dispatches, 106 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 23.0MB, sets 11706 (7406 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5088 (3180 same), gcopy 12978 hit 6618 miss (5.1 MB), clears folded 1431)
+[vk] t=132.8 frame 1208 21.4 fps max 226ms (4773 draws, 0 skipped, 4128 passes, 0 dispatches, 86 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 18.1MB, sets 9546 (6022 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 4128 (2580 same), gcopy 10578 hit 5418 miss (4.2 MB), clears folded 1161)
+[vk] t=134.8 frame 1251 21.3 fps max 189ms (4736 draws, 0 skipped, 4128 passes, 0 dispatches, 86 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 18.1MB, sets 9472 (5975 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 4128 (2580 same), gcopy 10504 hit 5344 miss (4.1 MB), clears folded 1161)
+[vk] t=136.8 frame 1284 16.4 fps max 223ms (3630 draws, 0 skipped, 3168 passes, 0 dispatches, 66 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 13.9MB, sets 7260 (4568 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 3168 (1980 same), gcopy 8052 hit 4092 miss (3.2 MB), clears folded 891)
+[vk] acquire blocked 93ms
+[vk] acquire blocked 80ms
+[vk] acquire blocked 134ms
+[vk] t=139.0 frame 1303 8.4 fps max 1021ms (2090 draws, 0 skipped, 1824 passes, 0 dispatches, 38 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 8.0MB, sets 4180 (2638 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 1824 (1140 same), gcopy 4636 hit 2356 miss (1.8 MB), clears folded 513)
+[vk] acquire blocked 192ms
+[vk] t=141.1 frame 1334 15.2 fps max 410ms (3410 draws, 0 skipped, 2976 passes, 0 dispatches, 62 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 13.0MB, sets 6820 (4306 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 2976 (1860 same), gcopy 7564 hit 3844 miss (3.0 MB), clears folded 837)
+[vk] acquire blocked 111ms
+[vk] acquire blocked 94ms
+[vk] acquire blocked 109ms
+[vk] t=143.1 frame 1368 16.8 fps max 608ms (3740 draws, 0 skipped, 3264 passes, 0 dispatches, 68 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 14.3MB, sets 7480 (4719 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 3264 (2040 same), gcopy 8296 hit 4216 miss (3.3 MB), clears folded 918)
+[vram] frame 1380: 3517 MB in blocks, 146 MB allocated, of 3635 MB budget (images the GPU draws 14 MB, from guest memory 4 MB, 0 MB of them unused for 240+ frames; the rest buffers and the heap copy): 1 images (0 MB) let go; 5 let go so far (2 MB), 0 made again
+[vk] t=145.2 frame 1386 8.8 fps max 1026ms (1980 draws, 0 skipped, 1728 passes, 0 dispatches, 36 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 7.6MB, sets 3960 (2502 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 1728 (1080 same), gcopy 4392 hit 2232 miss (1.7 MB), clears folded 486)
+[vk] acquire blocked 33ms
+[vk] t=147.2 frame 1403 8.4 fps max 757ms (1870 draws, 0 skipped, 1632 passes, 0 dispatches, 34 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 7.1MB, sets 3740 (2360 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 1632 (1020 same), gcopy 4148 hit 2108 miss (1.6 MB), clears folded 459)
+[vk] acquire blocked 32ms
+[vk] t=149.2 frame 1458 27.3 fps max 111ms (6050 draws, 0 skipped, 5280 passes, 0 dispatches, 110 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 23.1MB, sets 12100 (7641 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5280 (3300 same), gcopy 13420 hit 6820 miss (5.3 MB), clears folded 1485)
+[vk] t=151.2 frame 1476 9.0 fps max 860ms (1984 draws, 0 skipped, 1728 passes, 0 dispatches, 36 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 7.6MB, sets 3968 (2507 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 1728 (1080 same), gcopy 4400 hit 2240 miss (1.7 MB), clears folded 486)
+[vk] acquire blocked 53ms
+[vk] acquire blocked 62ms
+[vk] acquire blocked 389ms
+[vk] t=153.5 frame 1494 8.0 fps max 580ms (1998 draws, 0 skipped, 1728 passes, 0 dispatches, 36 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 7.6MB, sets 3996 (2508 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 1728 (1080 same), gcopy 4428 hit 2268 miss (1.7 MB), clears folded 486)
+[vk] t=155.5 frame 1499 2.4 fps max 1003ms (555 draws, 0 skipped, 480 passes, 0 dispatches, 10 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 2.1MB, sets 1110 (699 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 480 (300 same), gcopy 1230 hit 630 miss (0.5 MB), clears folded 135)
+[vk] t=157.5 frame 1530 15.5 fps max 800ms (3404 draws, 0 skipped, 2976 passes, 0 dispatches, 62 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 13.0MB, sets 6808 (4269 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 2976 (1860 same), gcopy 7552 hit 3832 miss (3.0 MB), clears folded 837)
+[vk] t=159.5 frame 1590 30.0 fps max 55ms (6778 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 27.8MB, sets 13556 (8589 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14947 hit 7796 miss (5.9 MB), clears folded 1620)
+[vk] t=161.5 frame 1641 25.5 fps max 170ms (5841 draws, 0 skipped, 4896 passes, 0 dispatches, 102 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 21.6MB, sets 11682 (7481 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 4896 (3060 same), gcopy 12855 hit 6786 miss (5.1 MB), clears folded 1377)
+[vk] t=163.5 frame 1701 30.0 fps max 54ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8741 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[input] GetNpadState id 0 lr 7000eb1afc
+[vk] t=165.5 frame 1760 29.5 fps max 68ms (6726 draws, 0 skipped, 5664 passes, 0 dispatches, 118 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.0MB, sets 13452 (8609 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5664 (3540 same), gcopy 14809 hit 7788 miss (5.8 MB), clears folded 1593)
+[vi] vsync timer late by 52ms (host throttling?)
+[vk] t=167.6 frame 1818 28.5 fps max 74ms (6612 draws, 0 skipped, 5568 passes, 0 dispatches, 116 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 24.5MB, sets 13224 (8429 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5568 (3480 same), gcopy 14558 hit 7656 miss (5.7 MB), clears folded 1566)
+[vk] t=169.6 frame 1874 27.9 fps max 110ms (6384 draws, 0 skipped, 5376 passes, 0 dispatches, 112 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 23.7MB, sets 12768 (8168 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5376 (3360 same), gcopy 14056 hit 7392 miss (5.5 MB), clears folded 1512)
+[vk] t=171.6 frame 1934 30.0 fps max 47ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8725 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=173.6 frame 1994 29.9 fps max 41ms (6846 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13692 (8766 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15072 hit 7932 miss (5.9 MB), clears folded 1620)
+[vk] t=175.6 frame 2055 30.1 fps max 56ms (6957 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.8MB, sets 13914 (8821 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15317 hit 8058 miss (6.0 MB), clears folded 1647)
+[vk] t=177.6 frame 2115 30.0 fps max 37ms (6716 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.9MB, sets 13432 (8523 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14860 hit 7672 miss (5.9 MB), clears folded 1620)
+[vk] t=179.6 frame 2174 29.5 fps max 67ms (6638 draws, 0 skipped, 5664 passes, 0 dispatches, 118 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 24.9MB, sets 13276 (8456 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5664 (3540 same), gcopy 14692 hit 7612 miss (5.8 MB), clears folded 1593)
+[vk] t=181.6 frame 2234 30.0 fps max 42ms (6720 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13440 (8550 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14880 hit 7680 miss (5.9 MB), clears folded 1620)
+[vk] t=183.6 frame 2293 29.2 fps max 77ms (6608 draws, 0 skipped, 5664 passes, 0 dispatches, 118 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 24.9MB, sets 13216 (8431 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5664 (3540 same), gcopy 14632 hit 7552 miss (5.8 MB), clears folded 1593)
+[vram] frame 2310: 3517 MB in blocks, 148 MB allocated, of 3635 MB budget (images the GPU draws 14 MB, from guest memory 6 MB, 2 MB of them unused for 240+ frames; the rest buffers and the heap copy): 2 images (2 MB) let go; 8 let go so far (6 MB), 0 made again
+[input] GetNpadState id 0 lr 7000eb1afc
+[vk] t=185.6 frame 2352 29.4 fps max 69ms (6608 draws, 0 skipped, 5664 passes, 0 dispatches, 118 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 24.9MB, sets 13216 (8431 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5664 (3540 same), gcopy 14632 hit 7552 miss (5.8 MB), clears folded 1593)
+[vk] t=187.6 frame 2412 30.0 fps max 66ms (6720 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13440 (8568 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14880 hit 7680 miss (5.9 MB), clears folded 1620)
+[vk] t=189.7 frame 2447 16.7 fps max 365ms (3920 draws, 0 skipped, 3360 passes, 0 dispatches, 70 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 14.8MB, sets 7840 (5000 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 3360 (2100 same), gcopy 8680 hit 4480 miss (3.4 MB), clears folded 945)
+[vk] t=191.8 frame 2490 21.3 fps max 259ms (4816 draws, 0 skipped, 4128 passes, 0 dispatches, 86 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 18.1MB, sets 9632 (6146 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 4128 (2580 same), gcopy 10664 hit 5504 miss (4.2 MB), clears folded 1161)
+[vk] t=193.8 frame 2546 27.9 fps max 97ms (6307 draws, 0 skipped, 5376 passes, 0 dispatches, 112 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 23.6MB, sets 12614 (8013 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5376 (3360 same), gcopy 13958 hit 7238 miss (5.5 MB), clears folded 1512)
+[vk] t=195.8 frame 2606 30.0 fps max 50ms (6697 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 28.3MB, sets 13394 (8504 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14815 hit 7634 miss (5.8 MB), clears folded 1620)
+[vk] t=197.8 frame 2667 30.0 fps max 34ms (6996 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.8MB, sets 13992 (8912 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15395 hit 8136 miss (6.1 MB), clears folded 1647)
+[vk] t=199.8 frame 2727 30.0 fps max 36ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8754 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=201.8 frame 2787 30.0 fps max 35ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8755 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=203.8 frame 2847 30.0 fps max 43ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8735 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=205.8 frame 2908 30.0 fps max 34ms (6954 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.8MB, sets 13908 (8885 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15311 hit 8052 miss (6.0 MB), clears folded 1647)
+[input] GetNpadState id 0 lr 7000eb1afc
+[vk] t=207.8 frame 2968 30.0 fps max 42ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8745 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=209.8 frame 3028 30.0 fps max 51ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8757 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=211.8 frame 3088 30.0 fps max 36ms (6884 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13768 (8774 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15148 hit 8008 miss (6.0 MB), clears folded 1620)
+[vk] t=213.9 frame 3148 29.0 fps max 97ms (6698 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 26.0MB, sets 13396 (8462 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14806 hit 7636 miss (5.8 MB), clears folded 1620)
+[vk] t=215.9 frame 3205 28.4 fps max 72ms (6431 draws, 0 skipped, 5472 passes, 0 dispatches, 114 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 24.1MB, sets 12862 (8204 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5472 (3420 same), gcopy 14230 hit 7390 miss (5.6 MB), clears folded 1539)
+[vk] t=217.9 frame 3265 30.0 fps max 36ms (6720 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13440 (8572 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14880 hit 7680 miss (5.9 MB), clears folded 1620)
+[vk] t=219.9 frame 3325 30.0 fps max 36ms (6720 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13440 (8570 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14880 hit 7680 miss (5.9 MB), clears folded 1620)
+[vram] frame 3360: 3517 MB in blocks, 149 MB allocated, of 3635 MB budget (images the GPU draws 14 MB, from guest memory 7 MB, 3 MB of them unused for 240+ frames; the rest buffers and the heap copy): 2 images (3 MB) let go; 11 let go so far (9 MB), 1 made again
+[vk] t=221.9 frame 3385 30.0 fps max 35ms (6720 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13440 (8550 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14880 hit 7680 miss (5.9 MB), clears folded 1620)
+[vk] t=223.9 frame 3446 30.0 fps max 34ms (6832 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.7MB, sets 13664 (8716 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15128 hit 7808 miss (6.0 MB), clears folded 1647)
+[vk] t=225.9 frame 3506 30.0 fps max 34ms (6738 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13476 (8594 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14916 hit 7716 miss (5.9 MB), clears folded 1620)
+[vk] t=228.0 frame 3567 30.0 fps max 35ms (6831 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 26.7MB, sets 13662 (8660 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15121 hit 7806 miss (6.0 MB), clears folded 1647)
+[vk] t=230.0 frame 3627 30.0 fps max 62ms (6829 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13658 (8680 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15038 hit 7898 miss (5.9 MB), clears folded 1620)
+[vk] t=232.0 frame 3688 30.0 fps max 35ms (6972 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.8MB, sets 13944 (8931 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15347 hit 8088 miss (6.0 MB), clears folded 1647)
+[vk] t=234.0 frame 3748 30.0 fps max 37ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8751 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=236.0 frame 3808 30.0 fps max 47ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8750 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=238.0 frame 3869 30.0 fps max 37ms (6954 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.8MB, sets 13908 (8883 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15311 hit 8052 miss (6.0 MB), clears folded 1647)
+[vk] t=240.0 frame 3929 30.0 fps max 39ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8745 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=242.0 frame 3989 30.0 fps max 38ms (6879 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13758 (8756 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15138 hit 7998 miss (6.0 MB), clears folded 1620)
+[vk] t=244.0 frame 4049 30.0 fps max 35ms (6701 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.9MB, sets 13402 (8498 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14815 hit 7642 miss (5.8 MB), clears folded 1620)
+[vk] t=246.0 frame 4109 30.0 fps max 34ms (6766 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13532 (8621 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14972 hit 7772 miss (5.9 MB), clears folded 1620)
+[vk] t=248.0 frame 4169 30.0 fps max 35ms (6720 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13440 (8566 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14880 hit 7680 miss (5.9 MB), clears folded 1620)
+[vk] t=250.0 frame 4229 30.0 fps max 35ms (6720 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13440 (8574 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14880 hit 7680 miss (5.9 MB), clears folded 1620)
+[vram] frame 4260: 3517 MB in blocks, 147 MB allocated, of 3635 MB budget (images the GPU draws 14 MB, from guest memory 4 MB, 1 MB of them unused for 240+ frames; the rest buffers and the heap copy): 2 images (1 MB) let go; 14 let go so far (11 MB), 4 made again
+[vk] t=252.0 frame 4289 30.0 fps max 39ms (6720 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13440 (8569 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14880 hit 7680 miss (5.9 MB), clears folded 1620)
+[vk] t=254.0 frame 4349 30.0 fps max 36ms (6720 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13440 (8570 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14880 hit 7680 miss (5.9 MB), clears folded 1620)
+[vk] t=256.1 frame 4410 30.0 fps max 37ms (6854 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.7MB, sets 13708 (8736 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15172 hit 7852 miss (6.0 MB), clears folded 1647)
+[vk] t=258.1 frame 4470 30.0 fps max 38ms (6706 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 26.0MB, sets 13412 (8509 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14852 hit 7652 miss (5.8 MB), clears folded 1620)
+[vk] t=260.1 frame 4530 30.0 fps max 34ms (6631 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.2MB, sets 13262 (8358 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14702 hit 7502 miss (5.8 MB), clears folded 1620)
+[vk] t=262.1 frame 4590 30.0 fps max 54ms (6615 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.2MB, sets 13230 (8359 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14670 hit 7470 miss (5.8 MB), clears folded 1620)
+[vk] t=264.1 frame 4650 30.0 fps max 46ms (6600 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.2MB, sets 13200 (8329 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14640 hit 7440 miss (5.8 MB), clears folded 1620)
+[vk] t=266.1 frame 4710 30.0 fps max 36ms (6600 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.2MB, sets 13200 (8319 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14640 hit 7440 miss (5.8 MB), clears folded 1620)
+[vk] t=268.1 frame 4770 29.9 fps max 41ms (6600 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.2MB, sets 13200 (8336 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14640 hit 7440 miss (5.8 MB), clears folded 1620)
+[vk] t=270.1 frame 4831 30.1 fps max 40ms (6710 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.6MB, sets 13420 (8461 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 14884 hit 7564 miss (5.9 MB), clears folded 1647)
+[vk] t=272.1 frame 4892 30.0 fps max 38ms (6749 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.7MB, sets 13498 (8505 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 14962 hit 7642 miss (5.9 MB), clears folded 1647)
+[vk] t=274.1 frame 4952 30.0 fps max 36ms (6699 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 27.7MB, sets 13398 (8459 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14802 hit 7638 miss (5.8 MB), clears folded 1620)
+[vk] t=276.1 frame 5012 30.0 fps max 38ms (6883 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13766 (8795 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15146 hit 8006 miss (6.0 MB), clears folded 1620)
+[vk] t=278.1 frame 5072 30.0 fps max 42ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8755 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=280.1 frame 5132 30.0 fps max 36ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8720 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vram] frame 5160: 3519 MB in blocks, 148 MB allocated, of 3639 MB budget (images the GPU draws 14 MB, from guest memory 6 MB, 0 MB of them unused for 240+ frames; the rest buffers and the heap copy): 1 images (0 MB) let go; 16 let go so far (13 MB), 7 made again
+[vk] t=282.1 frame 5192 30.0 fps max 39ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8751 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=284.1 frame 5252 30.0 fps max 36ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8741 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=286.1 frame 5312 30.0 fps max 37ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8745 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=288.2 frame 5373 30.0 fps max 38ms (6959 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.8MB, sets 13918 (8909 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15321 hit 8062 miss (6.0 MB), clears folded 1647)
+[vk] t=290.2 frame 5433 30.0 fps max 38ms (6846 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13692 (8663 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15072 hit 7932 miss (5.9 MB), clears folded 1620)
+[vk] t=292.2 frame 5480 22.8 fps max 183ms (5248 draws, 0 skipped, 4512 passes, 0 dispatches, 94 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 20.4MB, sets 10496 (6654 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 4512 (2820 same), gcopy 11611 hit 5984 miss (4.6 MB), clears folded 1269)
+[vk] t=294.2 frame 5540 30.0 fps max 36ms (6762 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13524 (8619 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14964 hit 7764 miss (5.9 MB), clears folded 1620)
+[vk] t=296.2 frame 5590 25.0 fps max 317ms (5600 draws, 0 skipped, 4800 passes, 0 dispatches, 100 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 21.1MB, sets 11200 (7116 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 4800 (3000 same), gcopy 12400 hit 6400 miss (4.9 MB), clears folded 1350)
+[vk] t=298.2 frame 5644 26.9 fps max 163ms (6048 draws, 0 skipped, 5184 passes, 0 dispatches, 108 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 22.8MB, sets 12096 (7712 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5184 (3240 same), gcopy 13392 hit 6912 miss (5.3 MB), clears folded 1458)
+[vk] t=300.3 frame 5703 29.3 fps max 75ms (6608 draws, 0 skipped, 5664 passes, 0 dispatches, 118 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 24.9MB, sets 13216 (8407 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5664 (3540 same), gcopy 14632 hit 7552 miss (5.8 MB), clears folded 1593)
+[vk] t=302.3 frame 5760 28.4 fps max 69ms (6384 draws, 0 skipped, 5472 passes, 0 dispatches, 114 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 24.0MB, sets 12768 (8148 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5472 (3420 same), gcopy 14136 hit 7296 miss (5.6 MB), clears folded 1539)
+[vk] t=304.3 frame 5820 29.9 fps max 62ms (6720 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13440 (8571 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14880 hit 7680 miss (5.9 MB), clears folded 1620)
+[vk] t=306.3 frame 5881 30.0 fps max 40ms (6832 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.7MB, sets 13664 (8713 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15128 hit 7808 miss (6.0 MB), clears folded 1647)
+[vk] t=308.3 frame 5941 30.0 fps max 41ms (6765 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13530 (8628 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14970 hit 7770 miss (5.9 MB), clears folded 1620)
+[vk] t=310.3 frame 6001 30.0 fps max 39ms (6709 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 28.3MB, sets 13418 (8502 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14826 hit 7658 miss (5.8 MB), clears folded 1620)
+[vk] t=312.3 frame 6061 30.0 fps max 38ms (6887 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13774 (8796 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15154 hit 8014 miss (6.0 MB), clears folded 1620)
+[vk] t=314.3 frame 6120 29.5 fps max 69ms (6726 draws, 0 skipped, 5664 passes, 0 dispatches, 118 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.0MB, sets 13452 (8592 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5664 (3540 same), gcopy 14809 hit 7788 miss (5.8 MB), clears folded 1593)
+[vk] t=316.3 frame 6180 30.0 fps max 36ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8747 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vram] frame 6240: 3519 MB in blocks, 148 MB allocated, of 3639 MB budget (images the GPU draws 14 MB, from guest memory 6 MB, 0 MB of them unused for 240+ frames; the rest buffers and the heap copy): 1 images (0 MB) let go; 19 let go so far (16 MB), 10 made again
+[vk] t=318.3 frame 6241 30.0 fps max 48ms (6954 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.8MB, sets 13908 (8878 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15311 hit 8052 miss (6.0 MB), clears folded 1647)
+[vk] t=320.4 frame 6302 30.0 fps max 38ms (6954 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.8MB, sets 13908 (8893 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15311 hit 8052 miss (6.0 MB), clears folded 1647)
+[vi] vsync timer late by 94ms (host throttling?)
+[vk] t=322.4 frame 6348 22.7 fps max 309ms (5244 draws, 0 skipped, 4416 passes, 0 dispatches, 92 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 19.5MB, sets 10488 (6710 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 4416 (2760 same), gcopy 11546 hit 6072 miss (4.6 MB), clears folded 1242)
+[vk] t=324.4 frame 6401 26.3 fps max 233ms (6042 draws, 0 skipped, 5088 passes, 0 dispatches, 106 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 22.4MB, sets 12084 (7721 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5088 (3180 same), gcopy 13303 hit 6996 miss (5.2 MB), clears folded 1431)
+[vk] t=326.5 frame 6459 27.7 fps max 119ms (6654 draws, 0 skipped, 5568 passes, 0 dispatches, 116 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 24.6MB, sets 13308 (8485 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5568 (3480 same), gcopy 14642 hit 7740 miss (5.8 MB), clears folded 1566)
+[vk] t=328.5 frame 6517 28.9 fps max 101ms (6482 draws, 0 skipped, 5568 passes, 0 dispatches, 116 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.2MB, sets 12964 (8223 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5568 (3480 same), gcopy 14322 hit 7396 miss (5.7 MB), clears folded 1566)
+[vk] t=330.5 frame 6577 30.0 fps max 35ms (6772 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13544 (8625 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14984 hit 7784 miss (5.9 MB), clears folded 1620)
+[vk] t=332.5 frame 6637 30.0 fps max 36ms (6720 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13440 (8567 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14880 hit 7680 miss (5.9 MB), clears folded 1620)
+[vk] t=334.5 frame 6696 29.4 fps max 80ms (6608 draws, 0 skipped, 5664 passes, 0 dispatches, 118 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 24.9MB, sets 13216 (8407 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5664 (3540 same), gcopy 14632 hit 7552 miss (5.8 MB), clears folded 1593)
+[vk] t=336.5 frame 6755 29.5 fps max 78ms (6608 draws, 0 skipped, 5664 passes, 0 dispatches, 118 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 24.9MB, sets 13216 (8403 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5664 (3540 same), gcopy 14632 hit 7552 miss (5.8 MB), clears folded 1593)
+[vk] t=338.5 frame 6815 30.0 fps max 50ms (6720 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13440 (8556 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14880 hit 7680 miss (5.9 MB), clears folded 1620)
+[vk] t=340.5 frame 6875 30.0 fps max 54ms (6730 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13460 (8574 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14900 hit 7700 miss (5.9 MB), clears folded 1620)
+[vk] t=342.5 frame 6933 28.9 fps max 107ms (6513 draws, 0 skipped, 5568 passes, 0 dispatches, 116 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 24.5MB, sets 13026 (8282 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5568 (3480 same), gcopy 14418 hit 7458 miss (5.7 MB), clears folded 1566)
+[vk] t=344.5 frame 6991 28.8 fps max 78ms (6563 draws, 0 skipped, 5568 passes, 0 dispatches, 116 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.5MB, sets 13126 (8325 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5568 (3480 same), gcopy 14465 hit 7558 miss (5.7 MB), clears folded 1566)
+[vk] t=346.6 frame 7048 28.2 fps max 111ms (6528 draws, 0 skipped, 5472 passes, 0 dispatches, 114 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 24.1MB, sets 13056 (8353 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5472 (3420 same), gcopy 14367 hit 7584 miss (5.7 MB), clears folded 1539)
+[vk] t=348.6 frame 7108 30.0 fps max 60ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8750 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=350.6 frame 7169 30.0 fps max 37ms (6954 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.8MB, sets 13908 (8883 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15311 hit 8052 miss (6.0 MB), clears folded 1647)
+[vram] frame 7200: 3519 MB in blocks, 147 MB allocated, of 3639 MB budget (images the GPU draws 14 MB, from guest memory 5 MB, 0 MB of them unused for 240+ frames; the rest buffers and the heap copy): 1 images (0 MB) let go; 22 let go so far (20 MB), 13 made again
+[vk] t=352.6 frame 7229 30.0 fps max 38ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8731 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=354.6 frame 7289 30.0 fps max 35ms (6840 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.4MB, sets 13680 (8746 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 15060 hit 7920 miss (5.9 MB), clears folded 1620)
+[vk] t=356.6 frame 7350 30.0 fps max 38ms (6991 draws, 0 skipped, 5856 passes, 0 dispatches, 122 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.8MB, sets 13982 (8938 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5856 (3660 same), gcopy 15385 hit 8126 miss (6.1 MB), clears folded 1647)
+[vk] t=358.6 frame 7405 27.4 fps max 198ms (6177 draws, 0 skipped, 5280 passes, 0 dispatches, 110 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 23.8MB, sets 12354 (7833 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5280 (3300 same), gcopy 13633 hit 7074 miss (5.4 MB), clears folded 1485)
+[vk] t=360.6 frame 7465 30.0 fps max 36ms (6759 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13518 (8601 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14958 hit 7758 miss (5.9 MB), clears folded 1620)
+[vk] t=362.6 frame 7525 30.0 fps max 37ms (6725 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13450 (8580 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14890 hit 7690 miss (5.9 MB), clears folded 1620)
+[vk] t=364.6 frame 7585 30.0 fps max 36ms (6720 draws, 0 skipped, 5760 passes, 0 dispatches, 120 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 25.3MB, sets 13440 (8564 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5760 (3600 same), gcopy 14880 hit 7680 miss (5.9 MB), clears folded 1620)
+[vk] t=366.6 frame 7643 28.8 fps max 74ms (6496 draws, 0 skipped, 5568 passes, 0 dispatches, 116 flushes, wait 0ms, compile 0 (warm 0), fbcopy 0 (+0 live), upload 24.5MB, sets 12992 (8289 shared), fbloop 0 (0 barriers), gmem waits 0 holds 0, uub 5568 (3480 same), gcopy 14384 hit 7424 miss (5.7 MB), clears folded 1566)
+[window] focus gained (frame 7649)
+[window] close requested (its close button, Alt+F4 or the desktop) (frame 7649)
+window closed
