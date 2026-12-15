@@ -1,0 +1,11 @@
+[Mario Kart 8 Deluxe BID=9EF5CAA2D5B933C7 TID=0100152000022000]
+[credits: Credits to xtatu ]
+
+[speed mod2x]
+04000000 0019D680 EEB02A00
+
+[speed mod3x]
+04000000 0019D680 EEB02A08
+
+[speed mod30x]
+04000000 0019D680 EEB32A0E

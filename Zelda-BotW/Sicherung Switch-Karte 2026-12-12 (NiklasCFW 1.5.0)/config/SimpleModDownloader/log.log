@@ -1,0 +1,190 @@
+23:39:53.095[0;34m[INFO][0m switch system theme: Light
+23:39:53.096[0;34m[INFO][0m Using platform Switch
+23:39:53.161[0;34m[INFO][0m glfw: GL Vendor: nouveau
+23:39:53.161[0;34m[INFO][0m glfw: GL Renderer: NV120
+23:39:53.161[0;34m[INFO][0m glfw: GL Version: 4.3 (Core Profile) Mesa 20.1.0-rc3
+23:39:53.161[0;34m[INFO][0m glfw: GLFW Version: 3.3.4
+23:39:53.222[0;34m[INFO][0m glfw: Monitor: Default
+23:39:53.223[0;32m[DEBUG][0m Vibration clear #0
+23:39:53.223[0;32m[DEBUG][0m Vibration clear #1
+23:39:53.223[0;32m[DEBUG][0m Vibration clear #2
+23:39:53.223[0;32m[DEBUG][0m Vibration clear #3
+23:39:53.223[0;32m[DEBUG][0m Vibration clear #4
+23:39:53.224[0;34m[INFO][0m switch system locale: de
+23:39:53.224[0;33m[WARNING][0m Cannot find custom font, (Searched at: romfs:/font/font.ttf)
+23:39:53.234[0;32m[DEBUG][0m Adding an inputs block token (tokens=1)
+23:39:53.924[0;32m[DEBUG][0m 23 games found
+23:39:53.926[0;32m[DEBUG][0m Cell #0 - added
+23:39:53.962[0;32m[DEBUG][0m Cell #1 - added
+23:39:53.999[0;32m[DEBUG][0m Cell #2 - added
+23:39:54.048[0;32m[DEBUG][0m Cell #3 - added
+23:39:54.082[0;32m[DEBUG][0m Cell #4 - added
+23:39:54.116[0;32m[DEBUG][0m Cell #5 - added
+23:39:54.116[0;32m[DEBUG][0m Giving focus to brls::SidebarItem
+23:39:54.118[0;32m[DEBUG][0m Hiding brls::AppletFrame (id="applet")
+23:39:54.118[0;32m[DEBUG][0m push activity to the stack
+23:39:54.118[0;32m[DEBUG][0m Showing brls::AppletFrame (id="applet")
+23:39:54.227[0;34m[INFO][0m Window size changed to 1280x720, content size: 1280x720 windowScale: 1
+23:39:54.227[0;34m[INFO][0m scale factor: 1
+23:39:54.346[0;32m[DEBUG][0m Removing an inputs block token (tokens=0)
+23:39:55.111[0;32m[DEBUG][0m Giving focus to GameCell
+23:39:55.180[0;32m[DEBUG][0m Requesting: https://gamebanana.com/apiv11/Util/Game/NameMatch?_sName=Fortnite%20for%20Nintendo%20Switch
+23:39:55.876[0;32m[DEBUG][0m Adding an inputs block token (tokens=1)
+23:39:55.876[0;32m[DEBUG][0m Pushing GameCell to the focus stack
+23:39:55.876[0;32m[DEBUG][0m Giving focus to brls::Button (id="brls/dialog/button1")
+23:39:55.885[0;32m[DEBUG][0m Hiding brls::Dialog
+23:39:55.885[0;32m[DEBUG][0m push activity to the stack
+23:39:55.885[0;32m[DEBUG][0m Showing brls::Dialog
+23:39:55.892[0;32m[DEBUG][0m Removing an inputs block token (tokens=0)
+23:39:57.581[0;32m[DEBUG][0m Adding an inputs block token (tokens=1)
+23:39:57.581[0;32m[DEBUG][0m Hiding brls::AppletFrame (id="applet")
+23:39:57.581[0;32m[DEBUG][0m Showing brls::AppletFrame (id="applet")
+23:39:57.581[0;32m[DEBUG][0m Giving focus to GameCell, and removing it from the focus stack
+23:39:57.581[0;32m[DEBUG][0m Giving focus to GameCell
+23:39:57.584[0;32m[DEBUG][0m Hiding brls::Dialog
+23:39:57.794[0;32m[DEBUG][0m Start delete top activity
+23:39:57.794[0;32m[DEBUG][0m Top activity deleted
+23:39:57.797[0;32m[DEBUG][0m Removing an inputs block token (tokens=0)
+23:39:57.811[0;32m[DEBUG][0m delete AppletFrame brls::AppletFrame (id="brls/dialog/applet")
+23:39:58.494[0;32m[DEBUG][0m Giving focus to GameCell
+23:39:58.593[0;32m[DEBUG][0m Cell #0 - destroyed
+23:39:58.721[0;32m[DEBUG][0m Cell #6 - added
+23:39:58.722[0;32m[DEBUG][0m Cell #1 - destroyed
+23:39:58.925[0;32m[DEBUG][0m Cell #7 - added
+23:39:59.026[0;32m[DEBUG][0m Cell #2 - destroyed
+23:39:59.827[0;32m[DEBUG][0m Giving focus to GameCell
+23:39:59.947[0;32m[DEBUG][0m Requesting: https://gamebanana.com/apiv11/Util/Game/NameMatch?_sName=Minecraft
+23:40:00.454[0;32m[DEBUG][0m Requesting: https://gamebanana.com/apiv11/Game/4507/ProfilePage
+23:40:00.922[0;32m[DEBUG][0m Requesting: https://gamebanana.com/apiv11/Game/4507/Subfeed?_nPage=1?_nPerpage=50&_csvModelInclusions=Mod
+23:40:01.507[0;32m[DEBUG][0m Downloading image: https://images.gamebanana.com/img/banners/games/594976768ba9e.jpg
+23:40:02.176[0;32m[DEBUG][0m 15 mods found
+23:40:02.179[0;32m[DEBUG][0m Cell #0 - added
+23:40:02.181[0;32m[DEBUG][0m Mod name : Crex56's Skyblock
+23:40:02.181[0;32m[DEBUG][0m Cell #1 - added
+23:40:02.182[0;32m[DEBUG][0m Mod name : Fortified
+23:40:02.191[0;32m[DEBUG][0m Cell #2 - added
+23:40:02.192[0;32m[DEBUG][0m Mod name : Crystalized
+23:40:02.192[0;32m[DEBUG][0m Cell #3 - added
+23:40:02.193[0;32m[DEBUG][0m Mod name : Skeleton CPM-? for minecraft
+23:40:02.194[0;32m[DEBUG][0m Cell #4 - added
+23:40:02.195[0;32m[DEBUG][0m Mod name : Ducky SMP Season 2 OFFICIAL Map
+23:40:02.195[0;32m[DEBUG][0m Cell #5 - added
+23:40:02.196[0;32m[DEBUG][0m Mod name : Rayman Pack (1.21.11)
+23:40:02.197[0;32m[DEBUG][0m Cell #6 - added
+23:40:02.197[0;32m[DEBUG][0m Giving focus to ModCell
+23:40:02.310[0;32m[DEBUG][0m Giving focus to ModCell
+23:40:02.427[0;32m[DEBUG][0m Mod name : Skeleton CPM-? for minecraft
+23:40:02.428[0;32m[DEBUG][0m Requesting: https://gamebanana.com/apiv11/Mod/652846?_csvProperties=_sText,_aFiles,_aPreviewMedia
+23:40:02.791[0;32m[DEBUG][0m File details: Name: skeleton_e1179.zip, URL: https://gamebanana.com/dl/1624154, Size: 9070, Checksum: 202b1ad881cf84fcec7fb54392aba08c, Date: 1770968816, ID: 1624154
+23:40:02.791[0;32m[DEBUG][0m Image URL: 698edb6e88bdd.jpg
+23:40:02.799[0;32m[DEBUG][0m Image URL: 698eddefb3f58.jpg
+23:40:02.821[0;32m[DEBUG][0m Giving focus to brls::ScrollingFrame (id="mod_preview_scrolling")
+23:40:02.828[0;32m[DEBUG][0m Adding spinners...
+23:40:02.828[0;32m[DEBUG][0m Number of image URLs: 2
+23:40:02.828[0;32m[DEBUG][0m Creating box for images 0 to 2
+23:40:02.828[0;32m[DEBUG][0m Box created with width: 1000, height: 70
+23:40:02.828[0;32m[DEBUG][0m Box added to screenshot_box.
+23:40:02.828[0;32m[DEBUG][0m Box added to smallScreenshotsBoxs.
+23:40:02.830[0;32m[DEBUG][0m Spinners added.
+23:40:02.830[0;32m[DEBUG][0m SpinnerViews size: 2
+23:40:02.830[0;32m[DEBUG][0m Downloading image 0
+23:40:02.830[0;32m[DEBUG][0m Downloading image: https://images.gamebanana.com/img/ss/mods/698edb6e88bdd.jpg
+23:40:03.471[0;32m[DEBUG][0m Downloaded image 0 with size 100091
+23:40:03.471[0;32m[DEBUG][0m Downloading image 1
+23:40:03.471[0;32m[DEBUG][0m Downloading image: https://images.gamebanana.com/img/ss/mods/698eddefb3f58.jpg
+23:40:03.506[0;32m[DEBUG][0m Replacing spinner with image 0
+23:40:04.743[0;32m[DEBUG][0m Downloaded image 1 with size 289114
+23:40:04.744[0;32m[DEBUG][0m Replacing spinner with image 1
+23:40:05.510[0;32m[DEBUG][0m Giving focus to ModCell
+23:40:06.810[0;32m[DEBUG][0m Giving focus to ModCell
+23:40:06.944[0;32m[DEBUG][0m Mod name : Ducky SMP Season 2 OFFICIAL Map
+23:40:06.945[0;32m[DEBUG][0m Requesting: https://gamebanana.com/apiv11/Mod/649909?_csvProperties=_sText,_aFiles,_aPreviewMedia
+23:40:07.503[0;32m[DEBUG][0m File details: Name: ducky_smp_s2.zip, URL: https://gamebanana.com/dl/1614314, Size: 548959264, Checksum: f8c99bad8eba078b9e70a2e98615afc8, Date: 1769893684, ID: 1614314
+23:40:07.503[0;32m[DEBUG][0m Image URL: 697e6e55338db.jpg
+23:40:07.503[0;32m[DEBUG][0m Image URL: 697e6e553ab1f.jpg
+23:40:07.523[0;32m[DEBUG][0m Giving focus to brls::Box
+23:40:07.528[0;32m[DEBUG][0m Adding spinners...
+23:40:07.528[0;32m[DEBUG][0m Number of image URLs: 2
+23:40:07.528[0;32m[DEBUG][0m Creating box for images 0 to 2
+23:40:07.537[0;32m[DEBUG][0m Box created with width: 1000, height: 70
+23:40:07.537[0;32m[DEBUG][0m Box added to screenshot_box.
+23:40:07.537[0;32m[DEBUG][0m Box added to smallScreenshotsBoxs.
+23:40:07.538[0;32m[DEBUG][0m Spinners added.
+23:40:07.538[0;32m[DEBUG][0m SpinnerViews size: 2
+23:40:07.538[0;32m[DEBUG][0m Downloading image 0
+23:40:07.539[0;32m[DEBUG][0m Downloading image: https://images.gamebanana.com/img/ss/mods/697e6e55338db.jpg
+23:40:08.044[0;32m[DEBUG][0m Giving focus to brls::ScrollingFrame (id="mod_preview_scrolling")
+23:40:08.910[0;32m[DEBUG][0m Downloaded image 0 with size 347479
+23:40:08.910[0;32m[DEBUG][0m Downloading image 1
+23:40:08.910[0;32m[DEBUG][0m Downloading image: https://images.gamebanana.com/img/ss/mods/697e6e553ab1f.jpg
+23:40:08.980[0;32m[DEBUG][0m Replacing spinner with image 0
+23:40:09.759[0;32m[DEBUG][0m Downloaded image 1 with size 217201
+23:40:09.761[0;32m[DEBUG][0m Replacing spinner with image 1
+23:40:10.744[0;32m[DEBUG][0m Giving focus to SpinnerImageView
+23:40:11.610[0;32m[DEBUG][0m Giving focus to ModCell
+23:40:13.628[0;32m[DEBUG][0m Cell #0 - added
+23:40:13.674[0;32m[DEBUG][0m Cell #1 - added
+23:40:13.718[0;32m[DEBUG][0m Cell #2 - added
+23:40:13.754[0;32m[DEBUG][0m Cell #3 - added
+23:40:13.783[0;32m[DEBUG][0m Cell #4 - added
+23:40:13.816[0;32m[DEBUG][0m Cell #5 - added
+23:40:13.847[0;32m[DEBUG][0m Cell #6 - added
+23:40:13.847[0;32m[DEBUG][0m Cell #6 - destroyed
+23:40:13.847[0;32m[DEBUG][0m Giving focus to GameCell
+23:40:14.794[0;32m[DEBUG][0m Giving focus to GameCell
+23:40:14.896[0;32m[DEBUG][0m Requesting: https://gamebanana.com/apiv11/Util/Game/NameMatch?_sName=Fortnite%20for%20Nintendo%20Switch
+23:40:15.418[0;32m[DEBUG][0m Adding an inputs block token (tokens=1)
+23:40:15.418[0;32m[DEBUG][0m Pushing GameCell to the focus stack
+23:40:15.418[0;32m[DEBUG][0m Giving focus to brls::Button (id="brls/dialog/button1")
+23:40:15.421[0;32m[DEBUG][0m Hiding brls::Dialog
+23:40:15.426[0;32m[DEBUG][0m push activity to the stack
+23:40:15.426[0;32m[DEBUG][0m Showing brls::Dialog
+23:40:15.433[0;32m[DEBUG][0m Removing an inputs block token (tokens=0)
+23:40:16.497[0;32m[DEBUG][0m Adding an inputs block token (tokens=1)
+23:40:16.497[0;32m[DEBUG][0m Hiding brls::AppletFrame (id="applet")
+23:40:16.497[0;32m[DEBUG][0m Showing brls::AppletFrame (id="applet")
+23:40:16.497[0;32m[DEBUG][0m Giving focus to GameCell, and removing it from the focus stack
+23:40:16.497[0;32m[DEBUG][0m Giving focus to GameCell
+23:40:16.500[0;32m[DEBUG][0m Hiding brls::Dialog
+23:40:16.710[0;32m[DEBUG][0m Start delete top activity
+23:40:16.710[0;32m[DEBUG][0m Top activity deleted
+23:40:16.714[0;32m[DEBUG][0m Removing an inputs block token (tokens=0)
+23:40:16.727[0;32m[DEBUG][0m delete AppletFrame brls::AppletFrame (id="brls/dialog/applet")
+23:40:18.663[0;32m[DEBUG][0m Requesting: https://gamebanana.com/apiv11/Util/Game/NameMatch?_sName=Fortnite%20for%20Nintendo%20Switch
+23:40:18.769[0;32m[DEBUG][0m Adding an inputs block token (tokens=1)
+23:40:18.772[0;32m[DEBUG][0m Pushing GameCell to the focus stack
+23:40:18.772[0;32m[DEBUG][0m Giving focus to brls::Button (id="brls/dialog/button1")
+23:40:18.775[0;32m[DEBUG][0m Hiding brls::Dialog
+23:40:18.775[0;32m[DEBUG][0m push activity to the stack
+23:40:18.775[0;32m[DEBUG][0m Showing brls::Dialog
+23:40:18.881[0;32m[DEBUG][0m Removing an inputs block token (tokens=0)
+23:40:23.364[0;32m[DEBUG][0m Adding an inputs block token (tokens=1)
+23:40:23.364[0;32m[DEBUG][0m Hiding brls::AppletFrame (id="applet")
+23:40:23.364[0;32m[DEBUG][0m Showing brls::AppletFrame (id="applet")
+23:40:23.364[0;32m[DEBUG][0m Giving focus to GameCell, and removing it from the focus stack
+23:40:23.364[0;32m[DEBUG][0m Giving focus to GameCell
+23:40:23.367[0;32m[DEBUG][0m Hiding brls::Dialog
+23:40:23.577[0;32m[DEBUG][0m Start delete top activity
+23:40:23.577[0;32m[DEBUG][0m Top activity deleted
+23:40:23.581[0;32m[DEBUG][0m Removing an inputs block token (tokens=0)
+23:40:23.594[0;32m[DEBUG][0m delete AppletFrame brls::AppletFrame (id="brls/dialog/applet")
+23:40:24.190[0;32m[DEBUG][0m Adding an inputs block token (tokens=1)
+23:40:24.190[0;32m[DEBUG][0m Pushing GameCell to the focus stack
+23:40:24.190[0;32m[DEBUG][0m Giving focus to brls::Button (id="brls/dialog/button1")
+23:40:24.193[0;32m[DEBUG][0m Hiding brls::Dialog
+23:40:24.193[0;32m[DEBUG][0m push activity to the stack
+23:40:24.193[0;32m[DEBUG][0m Showing brls::Dialog
+23:40:24.397[0;32m[DEBUG][0m Removing an inputs block token (tokens=0)
+23:40:25.161[0;32m[DEBUG][0m Giving focus to brls::Button (id="brls/dialog/button2")
+23:40:25.297[0;32m[DEBUG][0m Adding an inputs block token (tokens=1)
+23:40:25.297[0;32m[DEBUG][0m Hiding brls::AppletFrame (id="applet")
+23:40:25.297[0;32m[DEBUG][0m Showing brls::AppletFrame (id="applet")
+23:40:25.297[0;32m[DEBUG][0m Giving focus to GameCell, and removing it from the focus stack
+23:40:25.297[0;32m[DEBUG][0m Giving focus to GameCell
+23:40:25.300[0;32m[DEBUG][0m Hiding brls::Dialog
+23:40:25.511[0;32m[DEBUG][0m Start delete top activity
+23:40:25.511[0;32m[DEBUG][0m Top activity deleted
+23:40:25.514[0;32m[DEBUG][0m Removing an inputs block token (tokens=0)
+23:40:25.527[0;32m[DEBUG][0m delete AppletFrame brls::AppletFrame (id="brls/dialog/applet")
+23:40:25.535[0;34m[INFO][0m Exiting...
+23:40:25.535[0;32m[DEBUG][0m delete AppletFrame brls::AppletFrame (id="applet")

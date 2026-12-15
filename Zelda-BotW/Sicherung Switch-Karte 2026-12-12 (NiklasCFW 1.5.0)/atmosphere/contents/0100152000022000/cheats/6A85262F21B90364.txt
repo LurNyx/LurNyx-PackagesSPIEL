@@ -1,0 +1,14 @@
+[www.cheatslips.com]
+[credits:  Credits to xtatu updated  by DegenerateTrashGod]
+
+[cpu no move ]
+04000000 0083ADE4 48D80000
+
+[speed mod2x]
+04000000 0019D680 EEB02A00
+
+[speed mod3x]
+04000000 0019D680 EEB02A08
+
+[speed mod30x]
+04000000 0019D680 EEB32A0E

@@ -1,0 +1,3 @@
+default: Lakithunder = INACTIVE = 0
+default: Plessie = INACTIVE = 0
+default: Petey Piranha (Gold) = INACTIVE = 0

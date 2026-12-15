@@ -1,0 +1,258 @@
+ZELDA: BREATH OF THE WILD - MIT FREUNDEN AUF DEM PC
+====================================================
+Eingerichtet am 11.12.2026 - liegt auf der SD-Karte (Laufwerk D:)
+
+
+WAS IN DIESEM ORDNER IST
+------------------------
+  Zelda KOOP mit Freunden          Startet das Spiel mit dem Mehrspieler-Menue (fuer deine Freunde)
+  Zelda SOLO (und Ersteinrichtung) Startet das Spiel allein - und beim allerersten Mal die Einrichtung
+  Savage Wind\                     Savage Wind 0.7.1-beta.1: die PC-Version der Switch-Fassung
+                                   (kein Emulator, sondern ein "nativer Port" - laeuft dadurch sparsamer)
+  Savage Wind\Co-op\               Savage Wind Co-op 0.6.3.2: der Mehrspieler-Mod (online bis 8 Spieler)
+  Savage Wind\extracted\           Hier liegt spaeter das eingerichtete Spiel - NIE loeschen
+  Meine Spieldateien\              Hier legst du DEINE Spieldateien ab (siehe unten)
+  Mein Spielstand\                 Sicherung deines Spielstands von der Switch (vom 13.12.2026)
+  Savage Wind\save\                Dein Spielstand fuer die PC-Version - NIE loeschen
+  Switch-Design\                   Das reparierte Design "Eckige Symbole" (schon auf der Switch installiert)
+
+Auf dem Desktop gibt es die Verknuepfung "Zelda BotW", die diesen Ordner oeffnet.
+Neben diesem Ordner liegt auf der SD-Karte noch "Videos vom Laptop" mit deiner Aufnahme vom 28.10.2025
+(am 13.12.2026 von C: verschoben). Das ist die einzige Kopie, also die Karte nicht formatieren.
+WICHTIG: Die SD-Karte muss zum Spielen im Laptop stecken.
+Falls die Verknuepfungen mal nicht gehen (Karte steckt nicht, oder Windows hat ihr einen anderen
+Laufwerksbuchstaben gegeben): direkt "Savage Wind\savagewind.exe" (Solo) bzw.
+"Savage Wind\Co-op\Savage Wind Co-op.exe" (Koop) doppelklicken - das funktioniert immer.
+
+Beide Programme stammen von den offiziellen GitHub-Seiten, die Pruefsummen wurden kontrolliert:
+  https://github.com/Revivedx/SavageWindRecomp      (Savage Wind)
+  https://github.com/Jaumjvrs/SavageWind-Coop       (Koop-Mod)
+Beides sind inoffizielle Fan-Projekte (Beta-Stadium): Fehler und Abstuerze sind moeglich.
+
+
+WAS NOCH FEHLT - DAS KANNST NUR DU ERLEDIGEN
+--------------------------------------------
+1) DEINE SPIELDATEIEN
+   Das Spiel selbst ist NICHT dabei und wird auch nicht aus dem Internet geladen (das waere eine Raubkopie).
+   Savage Wind baut sich das Spiel aus DEINER eigenen Kopie:
+   - Zuerst auf der Switch Zelda auf Version 1.9.0 aktualisieren (die neueste Version).
+   - Dann die Spieldateien von deiner Switch holen - als diese Ordner:
+
+       exefs\   (enthaelt: main, main.npdm, rtld, sdk, subsdk0)
+       romfs\   (Grundspiel + Update 1.9.0 zusammengefuehrt, rund 41.000 Dateien, ca. 15 GB)
+       aoc1\    (optional, nur wenn du den Erweiterungspass hast: Teil 1)
+       aoc2\    (optional: Teil 2)
+
+   Die DLC-Ordner NICHT in romfs\ hineinkopieren, sonst haengt das Spiel spaeter nach Titanen-Bossen.
+   Auslesen laesst sich das nur auf einer gemoddeten Switch. Von einer ungemoddeten Switch kommt man an die
+   Spieldateien nicht heran - auch nicht per USB-Kabel.
+   Es muessen Dateien aus DEINEM eigenen Spiel sein: Die Dateien deiner Freunde zu kopieren, waere eine Raubkopie.
+   Rechtlicher Hinweis: In Deutschland ist das Umgehen eines Kopierschutzes grundsaetzlich nicht erlaubt,
+   auch fuer Privatkopien. Das liegt in deiner Verantwortung.
+
+2) VON DEINEN FREUNDEN
+   - Welche Co-op-Version sie benutzen. Alle in einer Runde brauchen dieselbe Version.
+     Du hast 0.6.3.2 (seit 13.12.2026). Dazu passen 0.6.3, 0.6.3.1 und 0.6.3.2.
+     0.6.2 oder aelter passt NICHT mehr (dann sollten sie updaten).
+   - Vom Gastgeber (Host): seine ADRESSE und den RAUMCODE.
+
+3) DEIN ALTER SPIELSTAND: erledigt am 13.12.2026 (siehe unten)
+
+
+ERSTER START - EINRICHTUNG (nur einmal noetig)
+----------------------------------------------
+Platz: Auf der SD-Karte sind gut 22 GB frei. Das reicht - aber NUR, wenn die Spieldateien nicht doppelt
+darauf liegen. Deshalb so vorgehen:
+
+1. Die Ordner exefs, romfs (und ggf. aoc1, aoc2) in "Meine Spieldateien" kopieren.
+   Das dauert etwa 25 Minuten - die SD-Karte schreibt nur langsam (ca. 11 MB/s). Lesen geht schnell genug.
+   Kommen die Dateien von der Speicherkarte deiner gemoddeten Switch: die Switch so anschliessen wie unter
+   "DEIN ALTER SPIELSTAND", Schritt C. Dann bleibt die Zelda-Karte im Laptop, und Claude kopiert direkt.
+   Klappt das nicht, brauchst du einen USB-Stick (mind. 32 GB) als Zwischenstation: Der Kartenleser des
+   Laptops ist mit dieser Zelda-Karte belegt, und auf C: ist zu wenig Platz.
+2. Am einfachsten: Claude Bescheid sagen - Claude erledigt den Rest und testet das Spiel.
+   Selbst machen: Die Ordner exefs, romfs, aoc1, aoc2 aus "Meine Spieldateien" nach "Savage Wind\extracted"
+   VERSCHIEBEN (Ausschneiden + Einfuegen, nicht kopieren - das geht auf derselben Karte sofort).
+   Savage Wind liest die Dateien dort direkt und kopiert sie nicht noch einmal.
+3. Laptop ans Ladekabel und alle anderen Programme schliessen (siehe "VOR JEDEM SPIELEN").
+4. "Zelda SOLO (und Ersteinrichtung)" doppelklicken.
+5. Im Fenster "Savage Wind Configuration" den Ordner "Savage Wind\extracted" waehlen
+   und auf "Set up game files" klicken.
+   (NICHT "Meine Spieldateien" waehlen - dann wuerde alles kopiert und die Karte liefe voll.)
+6. Warten. Savage Wind prueft die Version und uebersetzt den Spielcode fuer deinen PC.
+   Auf diesem Laptop kann das gut 1 Stunde oder laenger dauern. Danach werden noch Grafik-Shader vorbereitet.
+   WICHTIG: Mit Intel-Grafik kann sich das Programm beim Shader-Vorbereiten einfach schliessen.
+   Dann einfach wieder "Zelda SOLO (und Ersteinrichtung)" starten - es macht weiter und kommt jedes Mal weiter.
+   Kommt es trotzdem nicht weiter: Claude fragen. In den Test-Versionen von Savage Wind ("Nightly") ist der
+   Absturz seit dem 13.12.2026 behoben, in der normalen Version noch nicht.
+
+
+VOR JEDEM SPIELEN: SPEICHER FREIMACHEN (WICHTIG!)
+-------------------------------------------------
+Das Spiel verlangt von Windows rund 6,5 GB Speicher. Beim Einrichten waren mit den offenen Programmen nur noch
+etwa 6,4 GB frei - das reicht nicht. Deshalb vor dem Spielen schliessen (auch unten rechts neben der Uhr):
+  - Spotify                              (ca. 0,7 GB)
+  - Dawn Launcher ("Dawn (Feather)")     (ca. 1 GB)
+  - Claude (ca. 1,3 GB) und offene Browser-Fenster
+  - alles andere, was du gerade nicht brauchst
+Discord fuer den Sprachchat mit deinen Freunden kann offen bleiben (ca. 0,8 GB).
+Fehlt trotzdem Speicher, vergroessert Windows die Auslagerungsdatei auf C: - dort sind aber nur noch ca. 9 GB frei.
+Stuerzt das Spiel dann ab oder wird Windows sehr langsam: auf C: Platz schaffen
+(z. B. die restlichen 9,5 GB Bildschirmaufnahmen aus dem Ordner Videos auf einen USB-Stick verschieben).
+
+
+MIT FREUNDEN SPIELEN
+--------------------
+1. "Zelda KOOP mit Freunden" doppelklicken.
+   - Beim allerersten Mal bereitet der Mod etwa 1 Minute lang seine Dateien vor.
+   - Zeigt Windows "Der Computer wurde durch Windows geschuetzt": "Weitere Informationen" > "Trotzdem ausfuehren".
+   - Fragt Windows, ob das Programm ins Netzwerk darf: "Zulassen".
+   - Bietet der Mod ein Update an: nur annehmen, wenn deine Freunde auch auf diese Version gehen.
+2. Im Titelbild "Co-op" waehlen. (Mit installiertem DLC steckt es unter "Options".)
+3. Einem Freund BEITRETEN: Modus "Join", Adresse des Gastgebers, Port 47000, Raumcode des Gastgebers > "Start".
+   Dafuer musst du am Router nichts einstellen.
+   Selbst GASTGEBER sein: Modus "Host", deinen Namen > "Start". Dann Adresse und Raumcode an die Freunde schicken.
+   (Der Gastgeber braucht den UDP-Port 47000 offen - das macht das Spiel meist selbst ueber den Router.
+    Sagt das Spiel "CGNAT", soll lieber ein Freund Gastgeber sein.)
+   Seid ihr im selben WLAN: die "Same Wi-Fi address" des Gastgebers benutzen.
+   Klappt es so gar nicht, geht es auch ueber Steam (noch experimentell):
+   Options > Co-op > Play > Online > "Connection: Steam". Dafuer muss bei allen Steam laufen und ihr muesst bei
+   Steam befreundet sein. Als Gast unter "Steam host" den Freund auswaehlen, gleicher Raumcode.
+   Das noetige Steam-Teil holt sich der Mod aus deinem SteamVR (schon geprueft: passt).
+   Steam zeigt dich dabei als "Spacewar" spielend an - das ist normal.
+4. Zurueck im Titelbild "Continue" (weiterspielen) oder "New Game" (neues Spiel).
+   Sobald ihr beide in der Welt seid, taucht der andere Link nach ein paar Sekunden auf.
+
+Der Koop spielt immer auf einer KOPIE deines Spielstands - dein normaler Spielstand bleibt unveraendert.
+Raumcode nicht oeffentlich posten: Wer ihn hat, kann in deinem Spiel Dinge veraendern.
+
+
+GRAFIK FUER DIESEN LAPTOP
+-------------------------
+Schon eingetragen: 30 Bilder pro Sekunde, FSR 1 (kleinere Aufloesung, hochgerechnet),
+kurze Sichtweite und kleine Schatten ("Potato"), teure Effekte aus.
+(Die urspruenglichen Werte liegen in "Savage Wind\savagewind.ini.original".)
+Ruckelt es trotzdem: im Spiel Optionen (Esc oder F1) > Video > Graphics preset > "Potato".
+Tasten: F11 = Vollbild an/aus, F5 = sofort auf 30 Bilder/s begrenzen, F10 = Bildrate anzeigen.
+
+Ganz ehrlich: Dein Laptop (Intel UHD 620, 8 GB RAM) liegt unter den Empfehlungen von Savage Wind
+(16 GB RAM bei Onboard-Grafik). Ein anderer Spieler mit genau dieser Grafik hat es seit Version 0.7.1 zum
+Laufen gebracht - rechne aber mit Ruckeln. Ein zweiter Bildschirm braucht zusaetzlich Leistung.
+
+
+DEIN ALTER SPIELSTAND (erledigt)
+--------------------------------
+STAND 13.12.2026, 22:38 Uhr: Dein Spielstand ist von der Switch auf den PC kopiert, geprueft und eingespielt.
+Neuester Stand darin: 13. Dezember 2026, 22:18 Uhr, 15 Herzen, gut 109 Stunden Spielzeit.
+Er liegt in "Savage Wind\save\save_0" und als Sicherung in "Mein Spielstand".
+Die Schritte A bis C brauchst du nur noch, wenn du auf der Switch weitergespielt hast.
+
+Direkt von einer UNGEMODDETEN Switch kommt der Spielstand nicht auf den PC: Die Switch speichert ihn
+verschluesselt in ihrem internen Speicher (nicht auf der Speicherkarte), und per USB-Kabel gibt sie nur
+Screenshots und Videos frei. Der Weg fuehrt ueber deine GEMODDETE Switch:
+
+A) Spielstand von der normalen auf die gemoddete Switch holen - mit Nintendos eigenen Funktionen.
+   Vorher:
+   - Beide Switches brauchen Internet. Die gemoddete dafuer OHNE CFW starten (online mit CFW droht eine Sperre).
+     Ist sie schon gesperrt, klappt keiner der beiden Wege - beide laufen ueber Nintendos Server.
+   - Will die gemoddete Switch dabei ein System-Update: NOCH NICHT installieren. Die Reihenfolge ist wichtig:
+     1. Internen Speicher sichern: Hekate > Tools > Backup > erst BOOT0 und BOOT1, danach RAW GPP.
+        Braucht etwa 32 GB frei auf der Speicherkarte der Switch. NIE auf "Restore" tippen.
+     2. Mod aktualisieren: Auf deiner Switch ist das Paket NiklasCFW 1.5.0, das es nicht mehr weiter gibt.
+        Der Nachfolger OmniNX kann ab Version 2.3.0 das neueste System 23.6.0 (Stand 12.12.2026).
+        Anleitung dazu: https://docs.niklascfw.de/switch/omni-migrate/
+        Danach testen, ob die Mod startet.
+     3. Im normalen Zustand (OFW) und am Ladegeraet das System-Update machen.
+     4. Spielstand holen (Weg 1 unten).
+     5. Die Mod hat einen eigenen Speicher auf der Karte (emuMMC). Der Spielstand muss deshalb danach noch
+        vom normalen System in die Mod kopiert werden. Claude geht das mit dir durch.
+     Andersherum kann es passieren, dass die Mod nach dem System-Update nicht mehr startet.
+   - Auf der gemoddeten Switch muss ein Nutzer mit DEMSELBEN Nintendo-Account verknuepft sein.
+   - Liegt dort schon ein Zelda-Spielstand, wird er ueberschrieben.
+   Weg 1, mit Nintendo Switch Online (besser: der Spielstand bleibt auch auf der normalen Switch):
+     Normale Switch:   Systemeinstellungen > Datenverwaltung > Speicherdaten-Cloud > dein Nutzer >
+                       fuer Zelda ein aktuelles Backup erstellen.
+     Gemoddete Switch: Systemeinstellungen > Datenverwaltung > Speicherdaten-Cloud > Nutzer > Zelda >
+                       "Speicherdaten herunterladen".
+   Weg 2, ohne Nintendo Switch Online (beide mind. Systemversion 8.0.0, nebeneinander hinlegen):
+     Normale Switch:   Systemeinstellungen > Datenverwaltung > Speicherdaten uebertragen >
+                       "Speicherdaten an eine andere Konsole senden" > Nutzer > Zelda.
+     Gemoddete Switch: Systemeinstellungen > Datenverwaltung > Speicherdaten uebertragen >
+                       "Speicherdaten empfangen".
+     ACHTUNG: Dabei WANDERT der Spielstand - auf der normalen Switch ist er danach weg.
+     Zurueck geht es spaeter auf demselben Weg.
+B) Auf der gemoddeten Switch sichern: Hekate > Launch > CFW-EmuMMC. Zelda muss geschlossen sein.
+   NICHT JKSV benutzen: Es friert bei Zelda 1.9.0 ein (bekannter Fehler in JKSV, Stand 13.12.2026).
+   Stattdessen im Homebrew-Menue Sphaira (dort, wo auch Themezer liegt): Minus-Taste > "Spart" (so heisst
+   der Punkt fuer die Spielstaende) > Zelda markieren > X > "Sicherung" > "microSD-Karte (/dumps/)".
+   Bei "Konto" muss dein Nutzer stehen. Nicht "Wiederherstellen" waehlen (ueberschreibt den Spielstand).
+   Die Sicherung liegt dann auf der Speicherkarte der Switch im Ordner "dumps", Unterordner "Save".
+C) Auf den PC holen: Am einfachsten ohne Kabel. Sphaira auf der Switch offen lassen (Switch und Laptop im
+   selben WLAN) und Claude Bescheid sagen: Claude holt sich die Sicherung und spielt sie ein.
+   Mit Kabel (besser bei grossen Dateien): Die gemoddete Switch ausschalten, mit dem RCM-Stecker und dem
+   USB-Kabel am Laptop Hekate starten (TegraRcmGUI muss laufen). In Hekate: Tools > USB Tools > SD Card.
+   Die Speicherkarte der Switch erscheint dann als Laufwerk, die Zelda-Karte bleibt im Laptop.
+
+Hast du einen Spielstand auf anderem Weg bekommen: Leg ihn in den Ordner "Mein Spielstand" und sag Claude Bescheid.
+Selbst machen geht auch (vorher das Spiel schliessen):
+  - Switch-Spielstand: Die Dateien (Ordner 0 bis 5, option.sav usw.) unveraendert nach
+    "Savage Wind\save\save_0\" kopieren. Den alten "save"-Ordner vorher sichern.
+  - Wii-U-/Cemu-Spielstand: "Zelda SOLO" starten > Settings > Saves > "Import from Wii U / Cemu..."
+Achtung Koop: Der Koop-Spielstand ist eine Kopie, die beim ersten Koop-Start entsteht. Spielst du deinen alten
+Spielstand spaeter ein, muss auch der Koop-Spielstand neu angelegt werden (Options > Co-op > Save) -
+oder du laesst Claude das machen.
+
+
+ZELDA AUF DER SWITCH MIT MEHR BILDERN (erledigt)
+------------------------------------------------
+Gemoddete Switch, gemessen am 13.12.2026 im Handheld-Modus draussen in der Spielwelt:
+ohne Uebertakten etwa 43 Bilder, uebertaktet etwa 53 mit Akku und 60 am Ladekabel (normal sind hoechstens 30).
+- FPSLocker 3.5.1 mit SaltyNX 2.1.4 hebt die Sperre bei 30 Bildern auf. Das Ziel 60 ist gespeichert.
+- sys-clk 2.0.2 uebertaktet nur Zelda. Die Werte stehen auf der Switch-Karte in config\sys-clk\config.ini:
+  mit Akku CPU 1428, GPU 460, RAM 1600 MHz (normal: 1020, hoechstens 384, 1331),
+  am Ladekabel CPU 1785, GPU 768, RAM 1600 MHz, im Dock nur CPU 1785 MHz.
+- Menue oeffnen: L + R + Plus, am besten im Titelbild. Mit der Pfeiltaste nach rechts zu den Overlays.
+- Vor dem Standby Zelda speichern und beenden: Andere Nutzer melden Abstuerze beim Aufwachen.
+- Temperatur: im Status Monitor (FPS-Diagramm) auf den Wert "Skin" achten. Ab 58 Grad geht die Switch im
+  Handheld-Modus nach einer Minute von selbst in den Standby. Ab 55 Grad: Ladekabel ab oder Pause machen.
+- Luefter: Im selben Menue (Seite Pakete) ist Cool Curves auf "Max Temp 56" gestellt, dann kuehlt er frueher und
+  staerker. Nach einer Aenderung die Switch neu starten.
+- Am Fernseher oder Monitor: FPSLocker hat fuer das Dock ein eigenes Ziel ("Aendere FPS-Ziel"), es steht auf 60.
+  ReverseNX-RT 2.2.1 (im selben Menue) laesst Zelda auch im Dock das kleinere Handheld-Bild berechnen.
+  Gemessen am 13.12.2026: ohne das Programm 43 Bilder, mit dem Programm 60 (an einer anderen Stelle im Spiel).
+  Das Bild wird dabei etwas unschaerfer.
+  An: "Change system control", dann "Change mode", bis dort "Mode: Fake Handheld" steht.
+  Dauerhaft fuer Zelda merken: "Save current settings". Im Handheld-Modus aendert sich dadurch nichts.
+  Aus: noch einmal "Change system control", danach wieder "Save current settings".
+  Nur mit Tasten bedienen, nie mit dem Finger: Sonst kann die ganze Konsole abstuerzen. Nicht umschalten,
+  waehrend das Spiel speichert.
+- Bei besonderen Fundstuecken laeuft die Animation zu schnell. Das ist bekannt.
+- Vor einem System-Update der Switch erst nach neuen Versionen schauen: Alte Versionen koennen abstuerzen.
+- Wieder entfernen: Claude Bescheid sagen. Oder auf der Switch-Karte loeschen: den Ordner SaltySD,
+  atmosphere\contents\0000000000534C56, atmosphere\contents\00FF0000636C6BFF,
+  atmosphere\exefs_patches\SaltyNX_Fixes, switch\.overlays\FPSLocker.ovl,
+  switch\.overlays\sys-clk-overlay.ovl, switch\.overlays\ReverseNX-RT-ovl.ovl, switch\sys-clk-manager.nro
+  und config\sys-clk\config.ini.
+
+
+UPDATES - WICHTIG FUER DEN KOOP
+-------------------------------
+- Co-op 0.6.x braucht Savage Wind 0.7.1-beta.1 (genau das ist installiert).
+- Bietet Savage Wind ein Update an: erst annehmen, wenn es dazu eine passende Co-op-Version gibt.
+  Sonst startet der Koop nicht mehr, bis der Mod nachzieht.
+- Alle Spieler einer Runde brauchen dieselbe Co-op-Version - am besten gemeinsam updaten.
+
+
+WENN ETWAS NICHT GEHT
+---------------------
+- Spiel stuerzt ab, bleibt haengen oder Windows wird sehr langsam: meist zu wenig Speicher -
+  siehe "VOR JEDEM SPIELEN".
+- Absturz mit "exception c0000005": Spiel schliessen, "Savage Wind\savagewind.ini" mit dem Editor oeffnen,
+  "sparse_heap = auto" in "sparse_heap = off" aendern, speichern, neu starten.
+- Freund kann nicht verbinden: gleiche Co-op-Version? gleicher Raumcode? "Zulassen" bei der Windows-Frage geklickt?
+  Sonst die Steam-Verbindung probieren (siehe "MIT FREUNDEN SPIELEN").
+- "runs co-op protocol N, this build has M": ihr habt verschiedene Versionen.
+- Protokolle fuer die Fehlersuche: "Savage Wind\savagewind.log" und "Savage Wind\Co-op\play\savagewind.log".
+- Hilfe (englisch): https://github.com/Revivedx/SavageWindRecomp/blob/main/docs/FAQ.md
+  und die Koop-Anleitung "Savage Wind\Co-op\COOP-HOWTO.md".
+- Diesen Ordner NICHT in OneDrive verschieben: Synchronisieren stoert die Spielstaende.

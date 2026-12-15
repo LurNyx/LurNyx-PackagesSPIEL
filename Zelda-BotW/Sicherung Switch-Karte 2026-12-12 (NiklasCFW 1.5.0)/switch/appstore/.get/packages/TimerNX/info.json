@@ -1,0 +1,11 @@
+{
+ "title": "Timer-NX",
+ "description": "A countdown timer for Nintendo Switch",
+ "author": "SudoTronics",
+ "version": "3.0",
+ "license": "GPLv3",
+ "url": "https://github.com/Sudachi-E/Timer-NX",
+ "category": "tool",
+ "details": "A countdown timer for your Nintendo Switch. Set custom durations, with the ability to pause and resume and get notified when time's up with both haptic feedback and audio alerts.",
+ "changelog": "v3.0\\n- Fixed not being able to delete saved timers.\\n\\nv2.0\\nWhat's been added :\\n\\n- Now using @Borialis: https://github.com/xfangfang/borealis for the UI.\\n- Added the ability to save timers.\\n\\nInitial release"
+}
