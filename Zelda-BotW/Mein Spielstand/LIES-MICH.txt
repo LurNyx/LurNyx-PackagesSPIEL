@@ -1,0 +1,15 @@
+13.12.2026: Dein neuester Spielstand von der Switch ist "Bennett - 2026.12.13 @ 22.38.30.zip".
+Genau dieser Stand ist auch in Savage Wind eingespielt.
+Die anderen zip-Dateien und der Ordner "Zelda-Spielstand 2026-12-13" sind aeltere Sicherungen. Bitte alles behalten.
+
+Hier kannst du spaeter deinen alten Spielstand ablegen und Claude Bescheid sagen.
+
+Switch-Spielstand: der Ordner mit den Unterordnern 0, 1, 2 ... (darin game_data.sav, caption.sav, caption.jpg)
+                   und der Datei option.sav.
+Wii-U-/Cemu-Spielstand: der Ordner mit den Unterordnern 0, 1, 2 ... und option.sav
+                   (bei Cemu: mlc01\usr\save\00050000\101C9400 oder 101C9500\user\80000001).
+
+Alles einfach so hineinkopieren, wie es ist - nichts umbenennen.
+
+Liegt der Spielstand auf einer ungemoddeten Switch, geht es nur ueber deine gemoddete Switch.
+Wie, steht in der ANLEITUNG unter "DEIN ALTER SPIELSTAND".
