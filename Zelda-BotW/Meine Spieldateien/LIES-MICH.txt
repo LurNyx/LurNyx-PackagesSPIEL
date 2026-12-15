@@ -1,0 +1,12 @@
+Hier kommen deine eigenen Spieldateien von "Breath of the Wild" (Switch, Version 1.9.0) hinein:
+
+    Meine Spieldateien\
+        exefs\    main, main.npdm, rtld, sdk, subsdk0
+        romfs\    Grundspiel + Update 1.9.0 zusammengefuehrt (rund 41.000 Dateien, ca. 15 GB)
+        aoc1\     optional: Erweiterungspass Teil 1 (rund 7.000 Dateien, 1,4 GB)
+        aoc2\     optional: Erweiterungspass Teil 2 (nur System\AocVersion.txt)
+
+Das Kopieren auf die SD-Karte dauert etwa 25 Minuten (die Karte schreibt langsam).
+Danach Claude Bescheid sagen - oder selbst: die Ordner nach "Savage Wind\extracted" VERSCHIEBEN
+(nicht kopieren) und beim Einrichten "Savage Wind\extracted" auswaehlen.
+Diesen Ordner hier beim Einrichten NICHT auswaehlen - sonst wird alles kopiert und die Karte laeuft voll.
